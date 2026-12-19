@@ -4,21 +4,50 @@
   "timezone": "Africa/Lagos",
   "inbox": "C:/Users/YOU/Downloads/Smart Editor/nora/inbox",
   "projectsRoot": "C:/Users/YOU/Downloads/Smart Editor/videos",
-  "slots": ["06:00", "18:00"],
+  "slots": [
+    "06:00",
+    "18:00"
+  ],
   "metricool": {
     "blogId": "9044142",
     "networks": {
-      "instagram": { "caption": "long", "data": { "type": "REEL", "showReelOnFeed": true } },
-      "facebook":  { "caption": "long", "data": { "type": "REEL" } },
-      "tiktok":    { "caption": "short", "data": {} },
-      "youtube":   { "caption": "short", "data": { "type": "short", "madeForKids": false } },
-      "twitter":   { "caption": "short", "data": {}, "maxSeconds": 140 }
+      "instagram": {
+        "caption": "long",
+        "data": {
+          "type": "REEL",
+          "showReelOnFeed": true
+        }
+      },
+      "facebook": {
+        "caption": "long",
+        "data": {
+          "type": "REEL"
+        }
+      },
+      "tiktok": {
+        "caption": "short",
+        "data": {}
+      },
+      "youtube": {
+        "caption": "short",
+        "data": {
+          "type": "short",
+          "madeForKids": false
+        }
+      },
+      "twitter": {
+        "caption": "short",
+        "data": {},
+        "maxSeconds": 140
+      }
     },
     "maxUploadMB": 95
   },
-  "hosting": { "githubMediaRepo": "OWNER/degxifi-reels" },
+  "hosting": {
+    "githubMediaRepo": "OWNER/degxifi-reels"
+  },
   "drive": {
     "reelsFolderId": "1vOsavpQ3SMPiiv7fcElm6jLf3tHlNPWB",
-    "engineBackupFolderId": ""
+    "engineBackupFolderId": "1gqNrmpEREGVN6BPz9HBuqbToCZiPu2iM"
   }
 }
