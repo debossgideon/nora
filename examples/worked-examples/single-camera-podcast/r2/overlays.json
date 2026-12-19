@@ -1,0 +1,115 @@
+{
+ "transcript": "check/transcript.json",
+ "corrections": {
+  "acting.@40.37": "starting."
+ },
+ "keywords": [
+  "bachelors",
+  "commitment",
+  "career",
+  "marry",
+  "married",
+  "successful",
+  "females"
+ ],
+ "hookTitle": {
+  "start": 0.05,
+  "end": 5.1,
+  "plain": "Young, rich &",
+  "accent": "unmarried",
+  "caps": "WHY SO MANY?",
+  "pill": "BACHELORS IN NIGERIA"
+ },
+ "sections": [
+  {
+   "at": 28,
+   "dur": 3.6,
+   "label": "One reason:",
+   "title": "The ladies"
+  },
+  {
+   "at": 49.1,
+   "dur": 4.6,
+   "label": "Their parents:",
+   "title": "Built together"
+  }
+ ],
+ "emphasis": [
+  {
+   "from": 32.16,
+   "to": 35.7,
+   "lead": "Marriage as a means to",
+   "big": "escape poverty"
+  },
+  {
+   "from": 45.2,
+   "to": 47,
+   "lead": "For me, I will",
+   "big": "blame them"
+  },
+  {
+   "from": 57.82,
+   "to": 59.9,
+   "lead": "Nobody wants someone they'll",
+   "big": "build with"
+  }
+ ],
+ "commentCard": {
+  "at": 60.3,
+  "dur": 5.299999999999997,
+  "text": "BUILD",
+  "who": "@pamtechmedia"
+ },
+ "fx": [
+  {
+   "type": "badge",
+   "id": "b3",
+   "at": 8.56,
+   "until": 10.5,
+   "text": "3 girlfriends",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b4",
+   "at": 12.72,
+   "until": 14.6,
+   "text": "Running from commitment?",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b5",
+   "at": 15.95,
+   "until": 17.75,
+   "text": "Or just need time?",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b6",
+   "at": 37.3,
+   "until": 40.1,
+   "text": "“Just starting”? Not interested",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b7",
+   "at": 41.5,
+   "until": 42.7,
+   "text": "Already up there",
+   "y": 900,
+   "x": 0
+  }
+ ],
+ "outro": {
+  "at": 69.27,
+  "handle": "@pamtechmedia",
+  "tagline": "Would you build together?"
+ }
+}

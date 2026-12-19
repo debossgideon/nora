@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kallaway editing styles</title>
+<meta name="claude:search" content="A visual reference of four short-form and long-form video editing styles, each shown with a looping clip, key frames, palette and a recreate checklist. Dark page in the style of the videos themselves: bold sans titles with italic serif accents. Also known as an editing style guide, moodboard or video style library.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0b;--ink:#f4f4f2;--dim:#9a9a96;--line:#262624;--panel:#141413;--a:#c8102e}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip;
+ background-image:radial-gradient(#1c1c1b 1px,transparent 1px);background-size:18px 18px}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+i.s{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 10px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.05;margin:4px 0 8px;font-weight:800;letter-spacing:-.02em}
+h3{font-size:17px;margin:0 0 8px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.lede{color:var(--dim);font-size:17px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+nav a{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-weight:600;font-size:15px;background:#111}
+nav a:hover,nav a:focus-visible{border-color:var(--ink);outline:none}
+/* hero reel */
+.reel{display:grid;grid-template-columns:repeat(3,minmax(0,.56fr)) minmax(0,1.9fr);gap:14px;align-items:end;margin-top:28px}
+.reel a{text-decoration:none;display:block}
+.reel video{width:100%;display:block;border-radius:14px;border:1px solid var(--line);background:#000}
+.reel span{display:block;font-weight:700;font-size:14px;margin-top:8px}
+.reel small{display:block;color:var(--dim);font-size:13px}
+@media(max-width:760px){.reel{grid-template-columns:repeat(3,minmax(0,1fr))}.reel a:last-child{grid-column:1/-1}}
+/* style sections */
+section.st{border-top:1px solid var(--line)}
+.kick{color:var(--dim);font-weight:600;font-size:14px}
+.kick b{color:var(--a)}
+.top{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.top.wide{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+@media(max-width:760px){.top,.top.wide{grid-template-columns:minmax(0,1fr)}.top:not(.wide) .clip{max-width:300px}}
+.clip video{width:100%;display:block;border-radius:18px;border:1px solid #333;background:#000;box-shadow:0 0 0 6px #111,0 20px 60px -20px var(--a)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 16px}
+.meta span{font-size:13px;padding:4px 10px;border-radius:999px;background:#1a1a19;border:1px solid var(--line)}
+.use{border-left:3px solid var(--a);padding:2px 0 2px 14px;margin:16px 0}
+.use b{display:block;font-size:13px;color:var(--dim);font-weight:600}
+.sw{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.sw div{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--dim)}
+.sw i{width:26px;height:26px;border-radius:7px;border:1px solid #3a3a38;display:inline-block}
+ul.tr{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+ul.tr li{padding-left:18px;position:relative}
+ul.tr li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--a)}
+ul.tr b{font-weight:700}
+/* frames scroller */
+.fr{margin-top:28px}
+.row{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-color:#333 transparent}
+.row figure{margin:0;flex:0 0 auto;width:170px;scroll-snap-align:start}
+.row.w figure{width:300px}
+.row img{width:100%;display:block;border-radius:10px;border:1px solid var(--line)}
+.row figcaption{font-size:13px;color:var(--dim);margin-top:6px;line-height:1.35}
+.ctl{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.ctl div{display:flex;gap:6px}
+button{font:inherit;color:var(--ink);background:#161615;border:1px solid var(--line);border-radius:10px;min-width:44px;min-height:44px;cursor:pointer;font-size:18px}
+button:hover,button:focus-visible{border-color:var(--ink);outline:none}
+details{margin-top:22px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+summary{cursor:pointer;padding:14px 16px;font-weight:700;min-height:44px}
+summary:focus-visible{outline:2px solid var(--a);outline-offset:2px;border-radius:12px}
+details ul{margin:0;padding:0 16px 16px 36px;color:#d6d6d2}
+details li{margin:4px 0}
+/* compare */
+.cmp{display:grid;gap:14px;margin-top:20px}
+.cr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) minmax(0,1fr);gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.cr .n{font-weight:800;font-size:18px;line-height:1.15}
+.cr .n small{display:block;font-weight:500;color:var(--dim);font-size:13px}
+.cr .u{color:#d6d6d2;font-size:15px}
+.bar{height:12px;border-radius:6px;background:#1c1c1b;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:6px}
+.cr .p small{display:block;font-size:13px;color:var(--dim);margin-top:4px}
+@media(max-width:640px){.cr{grid-template-columns:minmax(0,1fr)}}
+.share{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:20px}
+.share div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.share b{display:block;margin-bottom:4px}
+.share p{color:var(--dim);font-size:15px;margin:0}
+footer{color:var(--dim);font-size:13px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <h1>Kallaway editing <i class="s">styles</i></h1>
+  <p class="lede">Four editing styles taken from four @kallawaymarketing videos. Each one has a looping clip, key frames, colours and a checklist for recreating it. They share one system: dark canvas, bold sans titles with one italic serif word, and graphics that draw the idea while the speaker talks.</p>
+  <nav class="scroll" aria-label="Styles">
+   <a href="#split">Dark Canvas Split</a><a href="#neon">Neon Glass</a><a href="#receipts">Red-Line Receipts</a><a href="#midnight">Midnight Glass</a><a href="#pick">Which to use</a>
+  </nav>
+  <div class="reel" id="reel"></div>
+ </div>
+</header>
+
+<main id="styles"></main>
+
+<section class="band" id="pick" style="border-top:1px solid var(--line)">
+ <div class="wrap">
+  <h2>Which <i class="s">one</i> to use</h2>
+  <p class="lede">Pick by what the video has to prove. The bar shows how often the camera cuts (graphic changes come on top of this).</p>
+  <div class="cmp" id="cmp"></div>
+  <div class="share">
+   <div><b>Constant in all four</b><p>Dark ground, white bold sans + one italic serif word per title, graphics that build the framework, close-up punch-ins for emphasis.</p></div>
+   <div><b>Shorts (styles 1–3)</b><p>Graphics on top, rounded speaker card on the bottom third, one-word captions in between.</p></div>
+   <div><b>Call to action</b><p>"Comment <i class="s">keyword</i>" + red "To Get The Doc" bar over the lead magnet. Styles 2 and 3 also put it mid-video.</p></div>
+   <div><b>Accent colour sets the mood</b><p>Red = attention and proof. Red + green glow = good vs bad. Blue = calm, premium, long-form.</p></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Frames and clips taken from the four reference videos in Downloads/REFERENCES. Full written notes live in STYLE_REFERENCE.md next to them.</div></footer>
+
+<script>
+{
+const S=[
+{id:"split",n:"Dark Canvas",s:"Split",rest:" Explainer",a:"#c8102e",clip:"m/c1.mp4",wide:false,
+ meta:["9:16 short","1:31","~13 cuts","8.5 cuts/min"],cpm:8.5,
+ use:"Timelines, categories, “how X changed”: anything with a structure you can draw.",
+ sum:"The frame is split in two. The top is a black dot-grid canvas where a timeline or tree builds the idea. The bottom is a rounded talking-head card. Every few beats it cuts to a full-screen close-up for emphasis.",
+ pal:[["#0b0b0b","Canvas"],["#ffffff","Type, lines"],["#c8102e","Node, CTA"],["#1e7a1e","Winner state"]],
+ tr:[["Split layout","2-line title on top, graphics in the middle, one-word caption, speaker card in the bottom 27%."],
+     ["Timeline / tree","Thin white lines, a red dot for “now”, labels in outlined pill boxes. Years slide past with motion blur."],
+     ["Virtual camera","Smooth push-ins and pans across the diagram."],
+     ["Phone-card carousel","Example clips in rounded cards slide in sideways, with neighbours peeking at the edges."],
+     ["Punch-ins","About 30% of runtime is a full-frame close-up, sometimes with an italic serif keyword over the face."],
+     ["End state","The winning buckets turn green, then the “Comment Format” red-bar call to action."]],
+ fr:[["s1_1","Hook: title + example-clip montage"],["s1_2","Punch-in with italic serif keyword"],["s1_3","Branching tree from the 2024 node"],["s1_4","Full-frame close-up, caption on chest"],["s1_5","Example in a phone card"],["s1_6","Bucket carousel on the timeline"],["s1_7","Winning buckets turn green"],["s1_8","Call to action: Comment “Format”"]],
+ ck:["1080×1920 comp, #0B0B0B ground, dot grid at 8–10%","Speaker plate in a rounded mask, bottom 27%, hands overlapping the edge","Fixed title: bold sans + one italic serif word","Word-by-word captions above the speaker card","Timeline and tree from shape layers: 2px white lines, red dot, pill labels","Null camera to push and pan, motion blur on","Phone-card carousel, 12px radius, thin border","Punch-in every 6–10s","Red-bar call to action over a grid of document pages"]},
+{id:"neon",n:"Neon",s:"Glass",rest:" Concept Board",a:"#39d353",clip:"m/c2.mp4",wide:false,
+ meta:["9:16 short","1:30","~9 cuts","6 cuts/min"],cpm:6,
+ use:"Abstract ideas and metaphors: comprehension, attention, “why your videos fail”.",
+ sum:"Same split layout as style 1, but the canvas swaps flat diagrams for glowing 3D objects and glass tiles. Every element has a soft bloom, and colour changes show good vs bad states.",
+ pal:[["#050505","Canvas"],["#e0202e","Emissive red"],["#39d353","Emissive green"],["#f2c230","Warning yellow"]],
+ tr:[["Glass keycap tiles","Dark bevelled squares holding a number or icon, used as chapter markers. The active one grows and the rest blur."],
+     ["Icon + name lockup","The concept’s icon tile sits above its name and becomes the section header."],
+     ["Hero objects","A wireframe brain drains green → yellow → red; a neon cone shows setup → context → point."],
+     ["Meters","A vertical “understanding level” bar beside a retention graph; progress bars under the B-roll."],
+     ["Glow everywhere","Bloom on all type and lines, with a vignette pulling to black."],
+     ["Early call to action","“Comment Story” arrives before the last section, then a close-up wrap-up."]],
+ fr:[["s2_1","Hook: thumbnails around a red tag"],["s2_2","Retention graph + understanding meter"],["s2_3","Glass tiles as chapter markers"],["s2_4","Wireframe brain changes colour"],["s2_5","B-roll in a glass frame + progress bar"],["s2_6","Neon line-and-bird metaphor"],["s2_7","Glowing red target"],["s2_8","Brain surrounded by example clips"]],
+ ck:["Everything from style 1: split, captions, punch-ins","Glass tile: rounded rect, #2A2A2A → #111 gradient, 1px highlight, outer glow","Bloom pass on all type and lines","One hero object per section that changes colour with state","A progress bar or meter for what is left or lost"]},
+{id:"receipts",n:"Red-Line",s:"Receipts",rest:" Explainer",a:"#e0001f",clip:"m/c3.mp4",wide:false,
+ meta:["9:16 short","0:50","~11 cuts","13 cuts/min"],cpm:13,
+ use:"Results, money, case studies: anything where the proof is a screenshot.",
+ sum:"Built on style 1 but tuned for proof. The canvas is full of receipts: earnings dashboards, profile grids and phone mockups. Red highlighter bars sit behind the titles, and money counters tick up with the voice-over.",
+ pal:[["#000000","Canvas"],["#d6001c","Signal red"],["#2ecc71","Money green"],["#ffffff","UI cards"]],
+ tr:[["Highlighter titles","A solid red bar wipes on behind a title line, or a thin red rule underlines it."],
+     ["Money counter","A red pill above the visual counts up: $979 → $9,613 → $26,883."],
+     ["Screenshots as evidence","Real payout and bonus screens in white cards with a red under-glow."],
+     ["Phone mockups","Thin iPhone frames, with a “Crosspost” pill travelling between them."],
+     ["Calendar fill","A 28-day grid fills with thumbnails and green ticks to show consistency."],
+     ["Double call to action","“Comment CREATOR” in red italic serif + an Application Link button, mid-video and at the end."]],
+ fr:[["s3_1","Title on a red highlight + money counter"],["s3_2","Earnings screenshot with red glow"],["s3_3","Logo reveal with italic serif word"],["s3_4","Mid-video call to action"],["s3_5","Phone mockup of the posting grid"],["s3_6","Calendar fills with green ticks"],["s3_7","Big revenue card"],["s3_8","End call to action + button"]],
+ ck:["Style 1 split layout and captions","Red rectangle wipes left → right, then the text reveals over it","A number counter for every dollar figure","White screenshot cards, 12px radius, 20–30px red outer glow","Translucent red spotlight circle on the detail being discussed","Call to action twice: keyword in red italic serif + red button"]},
+{id:"midnight",n:"Midnight",s:"Glass",rest:" Long-Form",a:"#3d7bff",clip:"m/c4.mp4",wide:true,
+ meta:["16:9 YouTube","19:56","~60 cuts","3 cuts/min","no captions"],cpm:3,
+ use:"Long horizontal tutorials and frameworks (“6 Ways To…”), courses, webinars.",
+ sum:"The long-form, horizontal version of the system. A-roll at a podcast mic, with frosted glass cards floating beside the head. Full-screen cutaways on a deep navy gradient carry the frameworks. A numbered chapter grid returns between sections so a 20-minute watch never feels lost.",
+ pal:[["#0b1730","Navy"],["#1b3a6b","Navy light"],["#3d7bff","Electric blue"],["#ff8a3d","Orange icon"]],
+ tr:[["Floating glass overlays","Frosted cards tracked into the empty space beside the speaker: avatars, numbers, stats."],
+     ["Chapter grid","A 2×3 grid of big numbers with glowing node corners. It returns between chapters, and each number turns into its icon and name."],
+     ["Mind-maps","A label branches into stacked glass list items, each with an outline icon and a grey description."],
+     ["Kinetic sentences","Text fades on word by word along a glowing wave line, with key words in white."],
+     ["Screen recordings","Browser and app captures in a window with a blue outer glow, with slow push-ins."],
+     ["Takeaway lower third","A bold title + one grey line, bottom left, closing each chapter."]],
+ fr:[["s4_1","Floating numbered glass cards"],["s4_2","“6 Ways” chapter grid"],["s4_3","Screen recording in a glowing window"],["s4_4","Mind-map of glass list items"],["s4_5","Concentric circle diagram"],["s4_6","Takeaway lower third"],["s4_7","Data visual: dots converge"],["s4_8","2×2 framework cards light up"]],
+ ck:["1920×1080, navy radial gradient for cutaways","Glass card: white 10% fill, background blur, white 15% stroke, #3D7BFF glow","One chapter-grid comp reused between sections","Mind-map template: label → bracket lines → glass list","Kinetic sentence along a glowing curve","Overlays tracked beside the speaker on the A-roll","Takeaway lower third, bottom left","Screen recordings in glowing windows, slow 100→105% scale"]}
+];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const vid=(src)=>`<video src="${src}" autoplay muted loop playsinline preload="metadata"></video>`;
+const title=s=>`${esc(s.n)} <i class="s">${esc(s.s)}</i>${esc(s.rest)}`;
+
+document.getElementById("reel").innerHTML=S.map(s=>`<a href="#${s.id}">${vid(s.clip)}<span>${title(s)}</span><small>${esc(s.meta[0])}</small></a>`).join("");
+
+document.getElementById("styles").innerHTML=S.map((s,k)=>`
+<section class="st band" id="${s.id}" style="--a:${s.a}">
+ <div class="wrap">
+  <div class="top${s.wide?" wide":""}">
+   <div class="clip">${vid(s.clip)}</div>
+   <div>
+    <div class="kick">Style ${k+1} of 4 · <b>●</b></div>
+    <h2>${title(s)}</h2>
+    <div class="meta">${s.meta.map(m=>`<span>${esc(m)}</span>`).join("")}</div>
+    <p>${esc(s.sum)}</p>
+    <div class="use"><b>Use it for</b>${esc(s.use)}</div>
+    <h3>Palette</h3>
+    <div class="sw">${s.pal.map(p=>`<div><i style="background:${p[0]}"></i>${esc(p[1])} ${p[0]}</div>`).join("")}</div>
+    <h3>Signature moves</h3>
+    <ul class="tr">${s.tr.map(t=>`<li><b>${esc(t[0])}.</b> ${esc(t[1])}</li>`).join("")}</ul>
+   </div>
+  </div>
+  <div class="fr">
+   <div class="ctl"><h3 style="margin:0">Key frames</h3><div><button type="button" data-r="${s.id}" data-d="-1" aria-label="Previous frames">‹</button><button type="button" data-r="${s.id}" data-d="1" aria-label="Next frames">›</button></div></div>
+   <div class="row${s.wide?" w":""}" id="row-${s.id}" tabindex="0" aria-label="${esc(s.n+" "+s.s)} key frames">
+    ${s.fr.map(f=>`<figure><img src="m/${f[0]}.jpg" alt="${esc(f[1])}" loading="lazy"><figcaption>${esc(f[1])}</figcaption></figure>`).join("")}
+   </div>
+  </div>
+  <details><summary>Recreate checklist</summary><ul>${s.ck.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></details>
+ </div>
+</section>`).join("");
+
+const max=Math.max(...S.map(s=>s.cpm));
+document.getElementById("cmp").innerHTML=S.map(s=>`
+<div class="cr"><div class="n"><a href="#${s.id}" style="text-decoration:none">${title(s)}</a><small>${esc(s.meta[0])} · ${esc(s.meta[1])}</small></div>
+<div class="u">${esc(s.use)}</div>
+<div class="p"><div class="bar"><i style="width:${s.cpm/max*100}%;background:${s.a}"></i></div><small>${s.cpm} cuts per minute</small></div></div>`).join("");
+
+const move=(id,d)=>{const r=document.getElementById("row-"+id);r.scrollBy({left:d*r.clientWidth*.8,behavior:"smooth"})};
+document.addEventListener("click",e=>{const b=e.target.closest("button[data-r]");if(b)move(b.dataset.r,+b.dataset.d)});
+document.querySelectorAll(".row").forEach(r=>r.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();r.scrollBy({left:(e.key==="ArrowRight"?1:-1)*r.clientWidth*.8,behavior:"smooth"})}}));
+
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll("video").forEach(v=>{v.removeAttribute("autoplay");v.pause();v.controls=true});
+}
+</script>
+</body>
+</html>

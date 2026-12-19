@@ -1,0 +1,158 @@
+{
+ "transcript": "check/transcript.json",
+ "corrections": {
+  "mass@25.39": "man's",
+  "outright,@104.09": "aright,",
+  "Three@67.72": "",
+  "or@67.80": "",
+  "four.@67.95": "",
+  "that@19.14": "the only that",
+  "managing.@70.11": "manager."
+ },
+ "keywords": [
+  "leadership",
+  "authority",
+  "leader",
+  "partner",
+  "union",
+  "hierarchy",
+  "consult",
+  "opinion"
+ ],
+ "hookTitle": {
+  "start": 0.05,
+  "end": 4,
+  "plain": "Who leads the",
+  "accent": "home?",
+  "caps": "HUSBAND OR WIFE",
+  "pill": "THE REAL ANSWER"
+ },
+ "sections": [
+  {
+   "at": 9.12,
+   "dur": 4.2,
+   "label": "The head has",
+   "title": "The final word"
+  },
+  {
+   "at": 20.27,
+   "dur": 3.6,
+   "label": "The wife is",
+   "title": "Also a leader"
+  },
+  {
+   "at": 37.34,
+   "dur": 4.2,
+   "label": "Nobody is taking",
+   "title": "Your place"
+  },
+  {
+   "at": 83,
+   "dur": 4,
+   "label": "Leadership is not",
+   "title": "Imposing authority"
+  }
+ ],
+ "emphasis": [
+  {
+   "from": 4.24,
+   "to": 6.5,
+   "lead": "Leadership is a collective",
+   "big": "effort"
+  },
+  {
+   "from": 51.26,
+   "to": 52.9,
+   "lead": "The man is",
+   "big": "my head"
+  }
+ ],
+ "commentCard": {
+  "at": 102.8,
+  "dur": 4.799999999999997,
+  "text": "PARTNERS",
+  "who": "@pamtechmedia"
+ },
+ "fx": [
+  {
+   "type": "badge",
+   "id": "b11",
+   "at": 25.1,
+   "until": 28.3,
+   "text": "Holds the home together",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b12",
+   "at": 43.1,
+   "until": 45.2,
+   "text": "Partner together",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b13",
+   "at": 57.1,
+   "until": 60.3,
+   "text": "CEO › HR › Staff",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "card",
+   "id": "rank",
+   "at": 62.2,
+   "until": 71.95,
+   "title": "Who can cancel an order?",
+   "lines": [
+    {
+     "at": 62.9,
+     "text": "Department head gives it"
+    },
+    {
+     "at": 65.5,
+     "text": "Managing director can cancel it"
+    },
+    {
+     "at": 68.8,
+     "text": "CEO can cancel that too"
+    }
+   ]
+  },
+  {
+   "type": "badge",
+   "id": "b14",
+   "at": 79.9,
+   "until": 81.5,
+   "text": "Consult him",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b15",
+   "at": 96.2,
+   "until": 99,
+   "text": "Get their opinion",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b16",
+   "at": 101.2,
+   "until": 102.6,
+   "text": "Bring people together",
+   "y": 900,
+   "x": 0
+  }
+ ],
+ "outro": {
+  "at": 107.94,
+  "handle": "@pamtechmedia",
+  "tagline": "Lead together"
+ }
+}

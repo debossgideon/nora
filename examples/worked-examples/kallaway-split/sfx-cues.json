@@ -1,0 +1,382 @@
+[
+ {
+  "t": 0.1,
+  "kind": "popup",
+  "gain": -6
+ },
+ {
+  "t": 0.35,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 0.47,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 0.59,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 1.36,
+  "kind": "pop",
+  "gain": -3
+ },
+ {
+  "t": 2.75,
+  "kind": "popup",
+  "gain": -6
+ },
+ {
+  "t": 6.32,
+  "kind": "pop",
+  "gain": -6
+ },
+ {
+  "t": 8,
+  "kind": "pop",
+  "gain": -6
+ },
+ {
+  "t": 9.44,
+  "kind": "check",
+  "gain": -6
+ },
+ {
+  "t": 10.24,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 11.133,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 14.267,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 14.5,
+  "kind": "popup",
+  "gain": -6
+ },
+ {
+  "t": 14.64,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 19.36,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 19.4,
+  "kind": "typing",
+  "gain": -10
+ },
+ {
+  "t": 20.89,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 20.95,
+  "kind": "typing",
+  "gain": -10
+ },
+ {
+  "t": 22.75,
+  "kind": "popup",
+  "gain": -6
+ },
+ {
+  "t": 23.36,
+  "kind": "sweep",
+  "gain": -4
+ },
+ {
+  "t": 25.12,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 26.64,
+  "kind": "check",
+  "gain": -6
+ },
+ {
+  "t": 27.133,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 29.633,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 29.75,
+  "kind": "popup",
+  "gain": -6
+ },
+ {
+  "t": 32.02,
+  "kind": "shimmer",
+  "gain": -4
+ },
+ {
+  "t": 32.74,
+  "kind": "check",
+  "gain": -6
+ },
+ {
+  "t": 33.78,
+  "kind": "check",
+  "gain": -6
+ },
+ {
+  "t": 34.5,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 38.267,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 38.5,
+  "kind": "popup",
+  "gain": -6
+ },
+ {
+  "t": 38.82,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 42.02,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 42.05,
+  "kind": "typing",
+  "gain": -10
+ },
+ {
+  "t": 43.91,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 43.95,
+  "kind": "typing",
+  "gain": -10
+ },
+ {
+  "t": 46.16,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 46.2,
+  "kind": "typing",
+  "gain": -10
+ },
+ {
+  "t": 47.75,
+  "kind": "popup",
+  "gain": -6
+ },
+ {
+  "t": 48.55,
+  "kind": "tick",
+  "gain": -3
+ },
+ {
+  "t": 50.1,
+  "kind": "thud",
+  "gain": -3
+ },
+ {
+  "t": 51.35,
+  "kind": "popup",
+  "gain": -6
+ },
+ {
+  "t": 54.23,
+  "kind": "pop",
+  "gain": -6
+ },
+ {
+  "t": 55.4,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 57.167,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 59.01,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 59.15,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 59.29,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 59.65,
+  "kind": "popup",
+  "gain": -6
+ },
+ {
+  "t": 60.37,
+  "kind": "thud",
+  "gain": -6
+ },
+ {
+  "t": 62.29,
+  "kind": "pop",
+  "gain": -6
+ },
+ {
+  "t": 66.21,
+  "kind": "pop",
+  "gain": -6
+ },
+ {
+  "t": 68.47,
+  "kind": "impact",
+  "gain": -6
+ },
+ {
+  "t": 69.6,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 70.967,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 71.05,
+  "kind": "popup",
+  "gain": -6
+ },
+ {
+  "t": 71.67,
+  "kind": "sweep",
+  "gain": -5
+ },
+ {
+  "t": 72,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 72.5,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 73,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 74.067,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 77.833,
+  "kind": "whoosh",
+  "gain": -6
+ },
+ {
+  "t": 78.1,
+  "kind": "popup",
+  "gain": -6
+ },
+ {
+  "t": 78.56,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 79.67,
+  "kind": "typing",
+  "gain": -10
+ },
+ {
+  "t": 83.12,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 83.2,
+  "kind": "typing",
+  "gain": -10
+ },
+ {
+  "t": 85.04,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 85.1,
+  "kind": "typing",
+  "gain": -10
+ },
+ {
+  "t": 86.16,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 86.3,
+  "kind": "typing",
+  "gain": -10
+ },
+ {
+  "t": 88.08,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 88.9,
+  "kind": "typing",
+  "gain": -10
+ },
+ {
+  "t": 90.8,
+  "kind": "message",
+  "gain": -6
+ },
+ {
+  "t": 91.9,
+  "kind": "pop",
+  "gain": -6
+ },
+ {
+  "t": 92.1,
+  "kind": "chime",
+  "gain": -6
+ }
+]

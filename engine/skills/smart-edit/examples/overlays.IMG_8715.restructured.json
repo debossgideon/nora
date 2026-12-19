@@ -1,0 +1,36 @@
+{
+  "transcript": "check/transcript.json",
+  "corrections": {
+    "you@3.12": "you?",
+    "in@3.60": "In",
+    "way?@4.64": "way,",
+    "Everybody's@5.12": "everybody's",
+    "end@23.40": "end.",
+    "these@23.72": "It's",
+    "No@64.35": "No,"
+  },
+  "keywords": [
+    "against", "rooting", "succeed.", "Lagos.", "videographers", "applicants,", "exercise",
+    "lady,", "energy,", "chill.", "attention.", "fail.", "restaurant", "poisoning.",
+    "happy", "dear.", "secretly", "nobody's", "expectations.", "public", "weird"
+  ],
+  "emphasis": [
+    { "from": 3.6, "to": 7.45, "lead": "In a very weird way, everybody's", "big": "Rooting for You" },
+    { "from": 39.84, "to": 41.8, "lead": "I want you to", "big": "Succeed" },
+    { "from": 53.44, "to": 55.3, "lead": "They're not waiting for you to", "big": "Fail" },
+    { "from": 72.83, "to": 75.2, "lead": "Everybody is secretly", "big": "Rooting for You" }
+  ],
+  "hookTitle": {
+    "start": 0, "end": 3.5,
+    "plain": "Who's", "accent": "Against You?",
+    "caps": "NOBODY",
+    "pill": "Hiring Story → Life Lesson"
+  },
+  "sections": [
+    { "at": 7.49, "dur": 3.0, "label": "The Story:", "title": "3 Weeks of Hiring" },
+    { "at": 41.85, "dur": 3.0, "label": "Lesson 1:", "title": "The Audience" },
+    { "at": 55.38, "dur": 3.0, "label": "Lesson 2:", "title": "The Restaurant" },
+    { "at": 68.68, "dur": 2.6, "label": "Remember:", "title": "They're for You" }
+  ],
+  "commentCard": { "at": 71.4, "dur": 5.52, "text": "ROOTING" }
+}

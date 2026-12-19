@@ -1,0 +1,130 @@
+{
+ "transcript": "check/transcript.json",
+ "corrections": {
+  "major@76.95": "measure",
+  "major@79.19": "measure",
+  "mass@80.47": "man's",
+  "make@71.44": "made",
+  "broke@63.81": "brought"
+ },
+ "keywords": [
+  "woman",
+  "marriage",
+  "leadership",
+  "capacity",
+  "judgment",
+  "election",
+  "background"
+ ],
+ "hookTitle": {
+  "start": 0.05,
+  "end": 4.3,
+  "plain": "What “I do”",
+  "accent": "really means",
+  "caps": "BEFORE YOU SAY IT",
+  "pill": "YOU CHOSE HIM"
+ },
+ "sections": [
+  {
+   "at": 22.7,
+   "dur": 3.9,
+   "label": "She already judged",
+   "title": "His leadership"
+  },
+  {
+   "at": 47.44,
+   "dur": 4.2,
+   "label": "It's like electing",
+   "title": "A president"
+  }
+ ],
+ "emphasis": [
+  {
+   "from": 18.96,
+   "to": 20.85,
+   "lead": "I am willing to",
+   "big": "submit"
+  },
+  {
+   "from": 31.38,
+   "to": 32.55,
+   "lead": "It's no longer",
+   "big": "a mystery"
+  },
+  {
+   "from": 69.83,
+   "to": 71.05,
+   "lead": "But you chose",
+   "big": "the president"
+  }
+ ],
+ "commentCard": {
+  "at": 77.6,
+  "dur": 5,
+  "text": "I DO",
+  "who": "@pamtechmedia"
+ },
+ "fx": [
+  {
+   "type": "badge",
+   "id": "b8",
+   "at": 4.48,
+   "until": 7.3,
+   "text": "He chooses",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b9",
+   "at": 7.84,
+   "until": 11.2,
+   "text": "She accepts or declines",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b10",
+   "at": 71.5,
+   "until": 74.1,
+   "text": "Check before you choose",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "card",
+   "id": "ido",
+   "at": 82.9,
+   "until": 90.6,
+   "title": "“I do” means I'm willing to…",
+   "lines": [
+    {
+     "at": 83.5,
+     "text": "Be under you",
+     "check": true
+    },
+    {
+     "at": 85.2,
+     "text": "Obey",
+     "check": true
+    },
+    {
+     "at": 87.1,
+     "text": "Work with you",
+     "check": true
+    },
+    {
+     "at": 88.9,
+     "text": "Have you lead me",
+     "check": true
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": 90.68,
+  "handle": "@pamtechmedia",
+  "tagline": "Choose who leads you"
+ }
+}

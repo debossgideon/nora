@@ -1,0 +1,29 @@
+
+/* ---- Brand fonts (the user's sans set, 2026-10-24). Append after style.css:
+   cat SKILL_DIR/styles/warm-serif/style.css SKILL_DIR/styles/brand-fonts.css > style.css
+   Roles: Montserrat = body/captions/cards, League Spartan = headlines, step
+   numbers, pills, Glacial Indifference = small labels (kickers, subs, meta).
+   Instrument Serif italic stays the keyword/accent font.
+   Milker is PERSONAL USE ONLY (library/fonts/personal-use-only); do not use it
+   on brand/client videos until the user buys a commercial licence. ---- */
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-Medium.otf") format("opentype"); font-weight: 500; font-display: block; }
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-SemiBold.otf") format("opentype"); font-weight: 600; font-display: block; }
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-Bold.otf") format("opentype"); font-weight: 700; font-display: block; }
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-ExtraBold.otf") format("opentype"); font-weight: 800; font-display: block; }
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-Black.otf") format("opentype"); font-weight: 900; font-display: block; }
+@font-face { font-family: "League Spartan"; src: url("fonts/leaguespartan-bold.woff2") format("woff2"); font-weight: 700; font-display: block; }
+@font-face { font-family: "Glacial Indifference"; src: url("fonts/GlacialIndifference-Regular.otf") format("opentype"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Glacial Indifference"; src: url("fonts/GlacialIndifference-Bold.otf") format("opentype"); font-weight: 700; font-display: block; }
+
+html, body, .lay, .comment, .fx-card, .fx-face-label, .fx-pill, .fx-feed, .fx-recap, .fx-meter { font-family: "Montserrat", "Instrument Serif", sans-serif; }
+.cap { font-family: "Montserrat", sans-serif; font-weight: 700; letter-spacing: -0.01em; }
+.emph .lead { font-family: "Montserrat", sans-serif; font-weight: 700; }
+.pill, .l-num, .l-title b, .o-handle { font-family: "League Spartan", "Montserrat", sans-serif; font-weight: 700; }
+.l-num { letter-spacing: -4px; }
+.pill { padding-top: 20px; padding-bottom: 12px; }
+.hook .caps, .l-kicker, .l-sub, .comment .who, .comment .head, .fx-meter-row b { font-family: "Glacial Indifference", "Montserrat", sans-serif; font-weight: 700; }
+.l-card b { font-family: "Montserrat", sans-serif; font-weight: 800; }
+/* League Spartan sits higher than Inter: give the step number a full line box
+   so it clears the kicker chip, and tighten tracked caps that run edge to edge */
+.l-num { line-height: 1; padding-top: 14px; }
+.hook .caps { letter-spacing: 0.32em; padding-left: 0.32em; }

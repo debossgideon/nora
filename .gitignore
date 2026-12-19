@@ -1,0 +1,15 @@
+# media and renders stay out of git (they live in Drive / release assets)
+*.mp4
+*.mov
+*.MOV
+*.wav
+*.mp3
+*.m4a
+inbox/*
+!inbox/README.md
+node_modules/
+dashboard/data/
+dashboard/config.json
+nora.config.json
+.env
+*.log

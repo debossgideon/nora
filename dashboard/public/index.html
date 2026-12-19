@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Render Control</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#070b12">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot" id="live-dot"></span><h1>Render Control</h1><span class="sub" id="clock"></span></div>
+  <nav>
+    <button class="tab on" data-view="live">Live</button>
+    <button class="tab" data-view="reports">Reports</button>
+    <button class="ghost" id="notify-btn" title="Get a desktop notification when a job finishes">🔔 Alerts off</button>
+  </nav>
+</header>
+
+<main id="view-live">
+  <section class="gauges">
+    <div class="gauge" id="g-cpu"><svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50"/></svg><div class="val"><b>–</b><span>CPU</span></div><small class="foot"></small></div>
+    <div class="gauge" id="g-gpu"><svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50"/></svg><div class="val"><b>–</b><span>GPU</span></div><small class="foot"></small></div>
+    <div class="gauge" id="g-ram"><svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50"/></svg><div class="val"><b>–</b><span>RAM</span></div><small class="foot"></small></div>
+    <div class="gauge" id="g-vram"><svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50"/></svg><div class="val"><b>–</b><span>VRAM</span></div><small class="foot"></small></div>
+    <div class="power card">
+      <div class="label">Power draw</div>
+      <div class="watts"><b id="w-total">–</b><span>W</span></div>
+      <div class="split"><span>CPU <b id="w-cpu">–</b> W<i id="w-est" title="Estimated from load. Run LibreHardwareMonitor's web server for measured CPU power.">est.</i></span><span>GPU <b id="w-gpu">–</b> W</span></div>
+      <canvas id="spark-w" height="46"></canvas>
+    </div>
+  </section>
+
+  <section class="card claude">
+    <div class="head"><h2>Claude sessions</h2><div class="counts" id="claude-counts"></div></div>
+    <div class="claude-top">
+      <div class="core-orb" id="orb"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><b id="orb-n">0</b><span>working</span></div>
+      <div class="tok-stats">
+        <div><small>Output tokens / min</small><b id="tok-rate">0</b></div>
+        <div><small>Output today</small><b id="tok-out">0</b></div>
+        <div><small>Fresh input today</small><b id="tok-in">0</b></div>
+        <div><small>Cache read today</small><b id="tok-cache">0</b></div>
+      </div>
+      <canvas id="spark-tok" height="70"></canvas>
+    </div>
+    <div id="sessions" class="sessions"></div>
+  </section>
+
+  <section class="card inbox">
+    <div class="head"><h2>Inbox</h2><small id="inbox-dir"></small></div>
+    <div id="inbox" class="inbox-list"><p class="empty">Drop a video into the inbox folder and tell Claude "new video".</p></div>
+  </section>
+
+  <section class="row">
+    <div class="card grow">
+      <div class="head"><h2>Jobs</h2><div class="counts" id="counts"></div></div>
+      <div id="jobs" class="jobs"><p class="empty">Waiting for data…</p></div>
+    </div>
+    <aside class="side">
+      <div class="card">
+        <div class="head"><h2>Load · last 3 min</h2></div>
+        <canvas id="spark-load" height="90"></canvas>
+        <div class="legend"><span class="l-cpu">CPU</span><span class="l-gpu">GPU</span></div>
+      </div>
+      <div class="card">
+        <div class="head"><h2>CPU cores</h2><small id="cpu-model"></small></div>
+        <div id="cores" class="cores"></div>
+      </div>
+      <div class="card">
+        <div class="head"><h2>Engines running</h2></div>
+        <div id="engines" class="engines"></div>
+      </div>
+      <div class="card">
+        <div class="head"><h2>Storage</h2></div>
+        <div id="disks"></div>
+      </div>
+    </aside>
+  </section>
+</main>
+
+<main id="view-reports" hidden>
+  <section class="totals" id="totals"></section>
+  <div class="card" style="margin-bottom:16px">
+    <div class="head"><h2>Claude token usage</h2><small>From Claude Code's session logs on this PC (last 7 days). Cache reads are re-used context, billed far cheaper than fresh input.</small></div>
+    <table class="reports"><thead><tr><th>Session</th><th>Where</th><th>Model</th><th>Last active</th><th>Replies</th><th>Output</th><th>Fresh input</th><th>Cache read</th><th>Cache write</th><th>Output today</th></tr></thead><tbody id="claude-rows"></tbody></table>
+  </div>
+  <div class="card">
+    <div class="head"><h2>Finished jobs</h2><small>Energy is the machine's whole draw while the job ran, shared between jobs running at the same time.</small></div>
+    <table class="reports"><thead><tr><th>Job</th><th>Finished</th><th>Time</th><th>Energy</th><th>Cost</th><th>CPU avg / peak</th><th>GPU avg / peak</th><th>Peak W</th><th>Stages</th></tr></thead><tbody id="report-rows"></tbody></table>
+  </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

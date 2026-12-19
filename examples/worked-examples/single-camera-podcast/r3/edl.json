@@ -1,0 +1,297 @@
+{
+ "source": "../source.mov",
+ "output": {
+  "width": 2160,
+  "height": 3840,
+  "fps": 30
+ },
+ "audioFadeSec": 0.02,
+ "segments": [
+  {
+   "beat": "speech",
+   "in": 723.67,
+   "out": 724.16
+  },
+  {
+   "beat": "speech",
+   "in": 724.49,
+   "out": 725.95
+  },
+  {
+   "beat": "speech",
+   "in": 726.12,
+   "out": 726.44
+  },
+  {
+   "beat": "speech",
+   "in": 726.79,
+   "out": 728.42
+  },
+  {
+   "beat": "speech",
+   "in": 729.48,
+   "out": 730.58
+  },
+  {
+   "beat": "speech",
+   "in": 731.71,
+   "out": 732.09
+  },
+  {
+   "beat": "speech",
+   "in": 732.32,
+   "out": 734.22
+  },
+  {
+   "beat": "speech",
+   "in": 734.56,
+   "out": 735.75
+  },
+  {
+   "beat": "speech",
+   "in": 735.92,
+   "out": 736.49
+  },
+  {
+   "beat": "speech",
+   "in": 737.35,
+   "out": 737.79
+  },
+  {
+   "beat": "speech",
+   "in": 737.97,
+   "out": 739.48
+  },
+  {
+   "beat": "speech",
+   "in": 739.84,
+   "out": 742.9
+  },
+  {
+   "beat": "speech",
+   "in": 743.2,
+   "out": 744.29
+  },
+  {
+   "beat": "speech",
+   "in": 744.48,
+   "out": 745.03
+  },
+  {
+   "beat": "speech",
+   "in": 745.15,
+   "out": 746.63
+  },
+  {
+   "beat": "speech",
+   "in": 746.77,
+   "out": 747.98
+  },
+  {
+   "beat": "speech",
+   "in": 748.1,
+   "out": 750.26
+  },
+  {
+   "beat": "speech",
+   "in": 750.49,
+   "out": 754.55
+  },
+  {
+   "beat": "speech",
+   "in": 754.65,
+   "out": 756.92
+  },
+  {
+   "beat": "speech",
+   "in": 757.04,
+   "out": 758.5
+  },
+  {
+   "beat": "speech",
+   "in": 758.66,
+   "out": 761.06
+  },
+  {
+   "beat": "speech",
+   "in": 761.23,
+   "out": 763.74
+  },
+  {
+   "beat": "speech",
+   "in": 763.95,
+   "out": 764.87
+  },
+  {
+   "beat": "speech",
+   "in": 765.01,
+   "out": 767.92
+  },
+  {
+   "beat": "speech",
+   "in": 768.01,
+   "out": 770.93
+  },
+  {
+   "beat": "speech",
+   "in": 771.34,
+   "out": 772.26
+  },
+  {
+   "beat": "speech",
+   "in": 772.43,
+   "out": 774.94
+  },
+  {
+   "beat": "speech",
+   "in": 775.26,
+   "out": 776.6
+  },
+  {
+   "beat": "speech",
+   "in": 777.26,
+   "out": 777.95
+  },
+  {
+   "beat": "speech",
+   "in": 778.16,
+   "out": 778.55
+  },
+  {
+   "beat": "speech",
+   "in": 778.67,
+   "out": 779.85
+  },
+  {
+   "beat": "speech",
+   "in": 780.04,
+   "out": 780.38
+  },
+  {
+   "beat": "speech",
+   "in": 780.68,
+   "out": 782.1
+  },
+  {
+   "beat": "speech",
+   "in": 782.56,
+   "out": 785.3
+  },
+  {
+   "beat": "speech",
+   "in": 785.59,
+   "out": 786.81
+  },
+  {
+   "beat": "speech",
+   "in": 787.12,
+   "out": 788.01
+  },
+  {
+   "beat": "speech",
+   "in": 788.33,
+   "out": 789.35
+  },
+  {
+   "beat": "speech",
+   "in": 789.57,
+   "out": 789.95
+  },
+  {
+   "beat": "speech",
+   "in": 790.41,
+   "out": 792.1
+  },
+  {
+   "beat": "speech",
+   "in": 792.44,
+   "out": 796.63
+  },
+  {
+   "beat": "speech",
+   "in": 796.76,
+   "out": 798.43
+  },
+  {
+   "beat": "speech",
+   "in": 798.53,
+   "out": 805.16
+  },
+  {
+   "beat": "speech",
+   "in": 805.26,
+   "out": 806.65
+  },
+  {
+   "beat": "speech",
+   "in": 807.05,
+   "out": 810.22
+  },
+  {
+   "beat": "speech",
+   "in": 810.33,
+   "out": 811.55
+  },
+  {
+   "beat": "speech",
+   "in": 811.92,
+   "out": 813.09
+  },
+  {
+   "beat": "speech",
+   "in": 813.71,
+   "out": 815.01
+  },
+  {
+   "beat": "speech",
+   "in": 815.2,
+   "out": 815.88
+  },
+  {
+   "beat": "speech",
+   "in": 816.07,
+   "out": 816.5
+  },
+  {
+   "beat": "speech",
+   "in": 816.9,
+   "out": 819.88
+  },
+  {
+   "beat": "speech",
+   "in": 820.11,
+   "out": 821.33
+  },
+  {
+   "beat": "speech",
+   "in": 821.44,
+   "out": 823.25
+  },
+  {
+   "beat": "speech",
+   "in": 823.4,
+   "out": 824.57
+  },
+  {
+   "beat": "speech",
+   "in": 824.67,
+   "out": 826.59
+  },
+  {
+   "beat": "speech",
+   "in": 826.83,
+   "out": 827.79
+  },
+  {
+   "beat": "speech",
+   "in": 827.95,
+   "out": 828.94
+  },
+  {
+   "beat": "speech",
+   "in": 829.11,
+   "out": 830.07
+  }
+ ],
+ "holdSec": 2.6
+}

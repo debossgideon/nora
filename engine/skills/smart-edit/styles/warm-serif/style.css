@@ -1,0 +1,180 @@
+@font-face { font-family: "Instrument Serif"; src: url("fonts/instrument-serif-latin-400-normal.woff2") format("woff2"); font-style: normal; font-display: block; }
+@font-face { font-family: "Instrument Serif"; src: url("fonts/instrument-serif-latin-400-italic.woff2") format("woff2"); font-style: italic; font-display: block; }
+@font-face { font-family: "Inter"; src: url("fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+@font-face { font-family: "Inter"; src: url("fonts/inter-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-display: block; }
+
+:root {
+  --yellow: #f2e27a;
+  --pill: #f4e36b;
+  --ink: #1b1712;
+  --white: #fffdf7;
+  --shadow: 0 2px 14px rgba(20, 12, 4, 0.55), 0 1px 3px rgba(20, 12, 4, 0.6);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000; font-family: "Inter", "Instrument Serif", sans-serif; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+
+#video-wrap { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; box-shadow: 0 18px 50px rgba(30, 20, 40, 0.28); }
+#video-wrap video, .subject-wrap video { transform-origin: 50% 32%; object-position: 50% 30%; }
+#video-wrap video { width: 100%; height: 100%; object-fit: cover; }
+.haze { position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.22) 0%, rgba(0, 0, 0, 0) 18%, rgba(0, 0, 0, 0) 52%, rgba(0, 0, 0, 0.5) 100%); }
+
+.clip { position: absolute; left: 0; width: 1080px; }
+
+/* Captions: white bold sans, keyword swaps to yellow italic serif */
+.cap { top: 1430px; text-align: center; padding: 0 70px; color: var(--white); font-weight: 600; font-size: 64px; line-height: 1.12; text-shadow: var(--shadow); }
+.kw, .serif-i { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; color: var(--yellow); }
+.cap .kw { font-size: 1.32em; line-height: 0.9; }
+
+/* Emphasis: small lead line + huge serif payoff */
+.emph { top: 1330px; text-align: center; padding: 0 60px; text-shadow: var(--shadow); }
+.emph .lead { color: var(--white); font-weight: 600; font-size: 56px; }
+.emph .big { display: block; font-size: 168px; line-height: 1.0; margin-top: 6px; }
+
+/* Hook title */
+.hook { top: 170px; text-align: center; text-shadow: var(--shadow); }
+.hook .title { font-family: "Instrument Serif", serif; font-size: 124px; line-height: 1; color: var(--white); }
+.hook .caps { margin-top: 18px; color: var(--white); font-weight: 600; font-size: 40px; letter-spacing: 0.55em; padding-left: 0.55em; }
+.pill-wrap { top: 440px; text-align: center; }
+.pill { display: inline-block; transform: rotate(-3deg); background: var(--pill); color: var(--ink); font-weight: 800; font-size: 60px; padding: 14px 36px 18px; border-radius: 22px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25); }
+
+/* Section title with sparkles */
+.section { top: 150px; text-align: center; text-shadow: var(--shadow); }
+.section .label { color: var(--white); font-weight: 600; font-size: 52px; vertical-align: middle; }
+.section .title { font-size: 112px; vertical-align: middle; }
+.sparkles { display: block; height: 60px; color: #fff6c9; font-size: 34px; letter-spacing: 22px; }
+.sparkles span { display: inline-block; }
+
+/* Instagram-style comment card */
+.comment { top: 120px; left: 120px; width: 840px; background: #fff; border-radius: 34px; padding: 26px 34px 30px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28); font-family: "Inter", sans-serif; }
+.comment .head { text-align: center; font-weight: 800; font-size: 30px; color: #111; margin-bottom: 22px; }
+.comment .row { display: flex; align-items: center; gap: 18px; }
+.comment .avatar { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); flex: none; }
+.comment .who { font-size: 24px; color: #777; font-weight: 600; }
+.comment .typed { font-size: 40px; font-weight: 800; color: #111; min-height: 48px; }
+.comment .heart { margin-left: auto; font-size: 52px; color: #ed2c4a; }
+
+/* Hook intro (intro.mjs): hero word behind the cut-out speaker */
+@font-face { font-family: "Anton"; src: url("fonts/anton-latin-400-normal.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Yellowtail"; src: url("fonts/yellowtail-latin-400-normal.woff2") format("woff2"); font-display: block; }
+:root { --intro-ink: #3a0b2c; --intro-hero: #5c0d45; }
+.subject-wrap { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.subject-wrap video { width: 100%; height: 100%; object-fit: cover; }
+.intro-hero { top: 262px; text-align: center; }
+.intro-hero .hero { display: inline-block; font-family: "Anton", sans-serif; font-size: 300px; line-height: 1; letter-spacing: 4px; color: var(--intro-hero); }
+.intro-hero .ch { display: inline-block; }
+.intro-top { top: 150px; text-align: center; color: var(--intro-ink); font-weight: 600; }
+.intro-top .sup-0 { font-size: 46px; }
+.intro-top .sup-1 { font-size: 64px; font-weight: 800; margin-top: 2px; }
+.intro-top .spark { position: absolute; color: #fff6c9; font-size: 54px; text-shadow: 0 2px 10px rgba(58, 11, 44, 0.5); }
+.intro-top .spark-0 { left: 120px; top: 200px; }
+.intro-top .spark-1 { right: 110px; top: 120px; font-size: 64px; }
+.intro-top .spark-2 { right: 170px; top: 470px; }
+.intro-accent { top: 452px; text-align: right; padding-right: 54px; }
+.intro-accent .accent { display: inline-block; font-family: "Yellowtail", cursive; font-size: 132px; color: var(--yellow); text-shadow: 0 4px 18px rgba(40, 8, 30, 0.65); }
+.intro-handoff { top: 1430px; text-align: center; color: var(--white); font-weight: 600; font-size: 72px; text-shadow: var(--shadow); }
+.intro-handoff .kw { font-size: 1.4em; }
+.intro-flash { top: 0; height: 1920px; }
+.intro-flash > .in { width: 100%; height: 100%; background: #fff; mix-blend-mode: difference; }
+
+/* Explainer layouts (layouts.mjs): FULL / STACK / CARD */
+:root { --panel: #ececf1; --coral: #e2633d; --ink-2: #16161a; }
+#panel { position: absolute; inset: 0; background: var(--panel); }
+.lay { top: 0; height: 1920px; font-family: "Inter", sans-serif; color: var(--ink-2); }
+.l-area { position: absolute; left: 0; width: 1080px; padding: 0 64px; }
+.l-mode-stack { top: 56px; height: 544px; }
+.l-mode-card { top: 96px; height: 1020px; }
+.l-kicker { display: inline-block; background: var(--coral); color: #fff; font-weight: 800; font-size: 22px; letter-spacing: 0.12em; padding: 8px 16px; border-radius: 999px; margin-bottom: 22px; }
+.l-header { display: flex; align-items: center; gap: 26px; margin-bottom: 40px; }
+.l-num { font-weight: 800; font-size: 210px; line-height: 0.85; color: var(--coral); letter-spacing: -6px; }
+.l-title { display: flex; flex-direction: column; line-height: 1; }
+.l-title b { font-weight: 800; font-size: 76px; }
+.l-title i { font-family: "Instrument Serif", serif; font-style: italic; font-size: 96px; color: var(--coral); }
+.l-items { display: flex; flex-direction: column; gap: 22px; }
+.l-items { align-items: flex-start; }
+.l-items .l-flow { align-self: center; margin-top: 10px; }
+.l-card { display: flex; align-items: center; gap: 28px; padding: 32px 40px; background: #fff; border-radius: 22px; box-shadow: 0 10px 30px rgba(30, 20, 40, 0.12); }
+.l-icon { font-size: 84px; line-height: 1; }
+.l-text { display: flex; flex-direction: column; gap: 4px; }
+.l-text b { font-weight: 800; font-size: 58px; }
+.l-sub { font-size: 40px; color: #6b6b75; font-weight: 600; }
+.l-flow { display: flex; align-items: center; gap: 0; }
+.l-node { display: flex; flex-direction: column; align-items: center; gap: 10px; background: #fff; border-radius: 24px; padding: 30px 26px 24px; min-width: 268px; box-shadow: 0 10px 30px rgba(30, 20, 40, 0.12); }
+.l-node .l-icon { font-size: 100px; }
+.l-label { font-weight: 800; font-size: 38px; text-align: center; }
+.l-link { width: 40px; height: 6px; background: var(--coral); border-radius: 3px; transform-origin: 0 50%; }
+
+/* Captions beside the speaker card */
+.cap.cap-card { top: 1260px; left: 480px; width: 560px; padding: 0; text-align: left; color: var(--ink-2); text-shadow: none; font-size: 58px; }
+.cap.cap-card .kw { color: var(--coral); }
+.cap.cap-stack { top: 1690px; }
+
+/* Motion-graphics transitions (fx.mjs): dark glass, orange glow */
+:root { --glow: #ff9a3c; --glass: rgba(14, 11, 9, 0.58); --line: rgba(255, 255, 255, 0.32); }
+.fx { top: 0; }
+.fx-full > .in, .fx-badge > .in { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.fx-top { top: 110px; text-align: center; }
+.fx-hands { top: 1030px; }
+.fx-card { display: inline-block; text-align: left; min-width: 640px; max-width: 900px; padding: 30px 40px 34px; border-radius: 26px; background: var(--glass); border: 2px solid var(--line); backdrop-filter: blur(10px); box-shadow: 0 0 40px rgba(255, 154, 60, 0.18); font-family: "Inter", sans-serif; color: #fff; }
+.fx-card-title { font-family: "Instrument Serif", serif; font-style: italic; font-size: 64px; color: var(--glow); margin-bottom: 16px; text-shadow: 0 0 22px rgba(255, 154, 60, 0.55); }
+.fx-line { display: flex; align-items: center; gap: 18px; font-weight: 600; font-size: 40px; margin-top: 10px; }
+.fx-bullet { width: 16px; height: 16px; border-radius: 50%; flex: none; box-shadow: 0 0 12px currentColor; }
+.fx-ok { color: #39d98a; font-weight: 800; margin-left: auto; text-shadow: 0 0 14px rgba(57, 217, 138, 0.8); }
+.fx-face { position: absolute; top: 40px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.fx-face.fx-left { left: 70px; }
+.fx-face.fx-right { right: 70px; }
+.fx-emoji { font-size: 128px; line-height: 1; }
+.fx-face-label { font-family: "Inter", sans-serif; font-weight: 700; font-size: 34px; color: #fff; text-shadow: var(--shadow); }
+.fx-dot { position: absolute; border-radius: 50%; background: var(--glow); box-shadow: 0 0 18px 4px rgba(255, 154, 60, 0.75); }
+.fx-dot.w { background: #fff6e6; box-shadow: 0 0 16px 4px rgba(255, 246, 230, 0.7); }
+.fx-grid-wrap { display: flex; align-items: flex-start; justify-content: center; gap: 36px; }
+.fx-grid { display: grid; gap: 10px; }
+.fx-cell { display: block; width: 26px; height: 26px; border-radius: 50%; background: var(--glow); box-shadow: 0 0 10px rgba(255, 154, 60, 0.8); }
+.fx-grid-labels { position: relative; width: 300px; height: 110px; }
+.fx-grid-label { position: absolute; left: 0; top: -22px; font-family: "Instrument Serif", serif; font-style: italic; font-size: 92px; line-height: 0.95; color: #fff; text-shadow: 0 0 24px rgba(255, 154, 60, 0.6); }
+.fx-pill { position: absolute; display: inline-block; padding: 12px 24px; border-radius: 999px; background: var(--glass); border: 2px solid var(--line); color: #fff; font-family: "Inter", sans-serif; font-weight: 700; font-size: 38px; box-shadow: 0 0 24px rgba(255, 154, 60, 0.35); }
+.fx-feed { display: inline-flex; flex-direction: column; gap: 14px; text-align: left; width: 860px; font-family: "Inter", sans-serif; }
+.fx-comment { display: flex; align-items: center; gap: 18px; padding: 16px 22px; border-radius: 20px; background: var(--glass); border: 1.5px solid var(--line); color: #fff; font-weight: 600; font-size: 36px; }
+.fx-avatar { width: 46px; height: 46px; border-radius: 50%; flex: none; }
+.fx-tag { align-self: flex-end; font-size: 22px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.55); }
+.fx-recap { display: inline-flex; flex-direction: column; gap: 18px; text-align: left; padding: 28px 40px; border-left: 3px dashed var(--line); font-family: "Inter", sans-serif; transform-origin: 100% 0; }
+.fx-recap-item { display: flex; align-items: center; gap: 18px; color: #fff; font-weight: 700; font-size: 46px; text-shadow: var(--shadow); }
+.fx-low { top: 1545px; }
+
+/* DM card variant (commentCard.variant = "dm") */
+.comment.dm .head { text-align: left; }
+.comment .heart.send { color: #3b82f6; font-size: 48px; }
+
+/* Outro card: dims the picture, IG glyph + @handle + tagline centred */
+.outro > .in { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.o-dim { position: absolute; inset: 0; background: rgba(8, 8, 10, 0.72); }
+.o-box { position: absolute; left: 0; width: 1080px; top: 760px; text-align: center; }
+.o-glyph { width: 170px; height: 170px; margin: 0 auto; border-radius: 48px; background: linear-gradient(135deg, #feda75, #fa7e1e 30%, #d62976 60%, #962fbf 85%, #4f5bd5); position: relative; box-shadow: 0 20px 60px rgba(214, 41, 118, 0.35); }
+.o-glyph::before { content: ""; position: absolute; inset: 34px; border: 12px solid #fff; border-radius: 38px; }
+.o-glyph span { position: absolute; left: 57px; top: 57px; width: 56px; height: 56px; border: 12px solid #fff; border-radius: 50%; box-sizing: border-box; }
+.o-glyph::after { content: ""; position: absolute; right: 50px; top: 46px; width: 14px; height: 14px; border-radius: 50%; background: #fff; }
+.o-handle { margin-top: 36px; color: #fff; font-weight: 700; font-size: 56px; letter-spacing: 0.02em; }
+.o-tag { margin-top: 14px; color: var(--yellow, #f2e27a); font-size: 84px; }
+
+/* Meter (fx type "meter"): light card for STACK panels */
+.fx-meter { position: absolute; left: 90px; width: 900px; padding: 30px 40px 36px; background: #fff; border-radius: 22px; box-shadow: 0 10px 30px rgba(30, 20, 40, 0.12); font-family: "Inter", sans-serif; color: #17171c; }
+.fx-meter-row { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; font-size: 40px; margin-bottom: 22px; }
+.fx-meter-row b { white-space: nowrap; }
+.fx-meter-note { font-family: "Instrument Serif", serif; font-style: italic; color: #e2633d; font-size: 48px; white-space: nowrap; }
+.fx-meter-track { height: 30px; border-radius: 15px; background: #ececf1; overflow: hidden; }
+.fx-meter-fill { display: block; height: 100%; width: 0%; border-radius: 15px; }
+
+/* Four-node flows (7 children incl. links) must fit 952px: compact nodes */
+.l-flow:has(> :nth-child(7)) .l-node { min-width: 196px; padding: 24px 14px 20px; }
+.l-flow:has(> :nth-child(7)) .l-node .l-icon { font-size: 80px; }
+.l-flow:has(> :nth-child(7)) .l-label { font-size: 32px; }
+.l-flow:has(> :nth-child(7)) .l-link { width: 28px; }
+
+/* fx triangle: three-corner framework diagram in the head-room (fx.mjs triangle) */
+.fx-tri > .in { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.fx-tri-panel { position: absolute; left: 30px; width: 1020px; height: 400px; border-radius: 30px; background: var(--glass); border: 2px solid var(--line); backdrop-filter: blur(10px); }
+.fx-tri-svg { position: absolute; left: 0; overflow: visible; }
+.fx-tri-label { position: absolute; width: 260px; color: #fff; text-shadow: var(--shadow); font-family: "Inter", sans-serif; }
+.fx-tri-label b { display: block; font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; font-size: 66px; line-height: 1; }
+.fx-tri-label span { display: block; margin-top: 6px; font-size: 27px; font-weight: 600; line-height: 1.25; }

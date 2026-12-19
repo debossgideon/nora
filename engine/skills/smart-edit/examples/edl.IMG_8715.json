@@ -1,0 +1,256 @@
+{
+  "source": "/path/to/IMG_8715.MOV",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "audioFadeSec": 0.02,
+  "segments": [
+    {
+      "beat": "speech",
+      "in": 1.48,
+      "out": 8.59
+    },
+    {
+      "beat": "speech",
+      "in": 9.15,
+      "out": 12.65
+    },
+    {
+      "beat": "speech",
+      "in": 12.85,
+      "out": 18.56
+    },
+    {
+      "beat": "speech",
+      "in": 19.14,
+      "out": 20.72
+    },
+    {
+      "beat": "speech",
+      "in": 21.38,
+      "out": 24.14
+    },
+    {
+      "beat": "speech",
+      "in": 24.28,
+      "out": 24.52
+    },
+    {
+      "beat": "speech",
+      "in": 24.79,
+      "out": 26.36
+    },
+    {
+      "beat": "speech",
+      "in": 27.6,
+      "out": 32.11
+    },
+    {
+      "beat": "speech",
+      "in": 32.26,
+      "out": 36.85
+    },
+    {
+      "beat": "speech",
+      "in": 37.01,
+      "out": 37.55
+    },
+    {
+      "beat": "speech",
+      "in": 37.67,
+      "out": 41.28
+    },
+    {
+      "beat": "speech",
+      "in": 41.43,
+      "out": 47.23
+    },
+    {
+      "beat": "speech",
+      "in": 47.4,
+      "out": 47.68
+    },
+    {
+      "beat": "speech",
+      "in": 47.88,
+      "out": 50.85
+    },
+    {
+      "beat": "speech",
+      "in": 51.19,
+      "out": 53.23
+    },
+    {
+      "beat": "speech",
+      "in": 53.83,
+      "out": 60.45
+    },
+    {
+      "beat": "speech",
+      "in": 60.68,
+      "out": 62.19
+    },
+    {
+      "beat": "speech",
+      "in": 62.58,
+      "out": 66.66
+    },
+    {
+      "beat": "speech",
+      "in": 67.08,
+      "out": 73.13
+    },
+    {
+      "beat": "speech",
+      "in": 73.69,
+      "out": 75.95
+    },
+    {
+      "beat": "speech",
+      "in": 76.07,
+      "out": 82.63
+    },
+    {
+      "beat": "speech",
+      "in": 83.6,
+      "out": 89.98
+    },
+    {
+      "beat": "speech",
+      "in": 90.1,
+      "out": 94.51
+    },
+    {
+      "beat": "speech",
+      "in": 94.86,
+      "out": 96.18
+    },
+    {
+      "beat": "speech",
+      "in": 97.01,
+      "out": 98.13
+    },
+    {
+      "beat": "speech",
+      "in": 98.51,
+      "out": 100.69
+    },
+    {
+      "beat": "speech",
+      "in": 102.01,
+      "out": 103.84
+    },
+    {
+      "beat": "speech",
+      "in": 104.04,
+      "out": 104.33
+    },
+    {
+      "beat": "speech",
+      "in": 104.64,
+      "out": 108.64
+    },
+    {
+      "beat": "speech",
+      "in": 108.82,
+      "out": 110.69
+    },
+    {
+      "beat": "speech",
+      "in": 111.15,
+      "out": 113.14
+    },
+    {
+      "beat": "speech",
+      "in": 113.27,
+      "out": 115.73
+    },
+    {
+      "beat": "speech",
+      "in": 116.1,
+      "out": 119.95
+    },
+    {
+      "beat": "speech",
+      "in": 120.24,
+      "out": 125.23
+    },
+    {
+      "beat": "speech",
+      "in": 125.46,
+      "out": 133.4
+    },
+    {
+      "beat": "speech",
+      "in": 133.65,
+      "out": 135.78
+    },
+    {
+      "beat": "speech",
+      "in": 136.4,
+      "out": 138.29
+    },
+    {
+      "beat": "speech",
+      "in": 138.51,
+      "out": 142.81
+    },
+    {
+      "beat": "speech",
+      "in": 143.5,
+      "out": 145.75
+    },
+    {
+      "beat": "speech",
+      "in": 146.23,
+      "out": 152.72
+    },
+    {
+      "beat": "speech",
+      "in": 152.97,
+      "out": 153.75
+    },
+    {
+      "beat": "speech",
+      "in": 153.98,
+      "out": 159.33
+    },
+    {
+      "beat": "speech",
+      "in": 159.46,
+      "out": 160.09
+    },
+    {
+      "beat": "speech",
+      "in": 160.26,
+      "out": 162.3
+    },
+    {
+      "beat": "speech",
+      "in": 164.13,
+      "out": 166.11
+    },
+    {
+      "beat": "speech",
+      "in": 166.46,
+      "out": 173.57
+    },
+    {
+      "beat": "speech",
+      "in": 173.92,
+      "out": 177.37
+    },
+    {
+      "beat": "speech",
+      "in": 177.77,
+      "out": 178.82
+    },
+    {
+      "beat": "speech",
+      "in": 179.51,
+      "out": 181.29
+    }
+  ]
+}

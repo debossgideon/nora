@@ -1,0 +1,39 @@
+/* ---- Caption presets (2026-12-12). Append LAST:
+   cat warm-serif/style.css brand-fonts.css captions.css > style.css
+   Pick with overlays.captionStyle; position (.cap top) stays per-footage.
+   Perf: only opacity/transform/color are animated; shadows are static. ---- */
+.cap .w { display: inline-block; transform-origin: 50% 70%; margin: 0 0.06em; }
+
+/* hormozi: heavy caps, thick dark stroke, said word turns accent (tweened), keyword green */
+.cap.cs-hormozi { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 74px; line-height: 1.06;
+  text-transform: uppercase; letter-spacing: -0.005em; color: #fff;
+  -webkit-text-stroke: 9px #000; paint-order: stroke fill; text-shadow: 0 6px 0 rgba(0,0,0,0.55); }
+.cap.cs-hormozi .kw { font-family: "Montserrat", sans-serif; font-style: normal; font-weight: 900; font-size: 1em; line-height: inherit; color: #3ee07a; }
+
+/* beast: 1–2 giant words, yellow/white, chunky stroke, each word punches in */
+.cap.cs-beast { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 96px; line-height: 1.0;
+  text-transform: uppercase; color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill;
+  text-shadow: 0 8px 0 rgba(0,0,0,0.6); }
+.cap.cs-beast .w { opacity: 0; }
+.cap.cs-beast .w1, .cap.cs-beast .kw { color: #ffe600; }
+.cap.cs-beast .kw { font-family: "Montserrat", sans-serif; font-style: normal; font-weight: 900; font-size: 1.08em; line-height: inherit; }
+
+/* karaoke: full line visible dimmed, words light up as spoken */
+.cap.cs-karaoke { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 66px; color: #fff;
+  text-shadow: 0 3px 12px rgba(0,0,0,0.7); }
+.cap.cs-karaoke .w { opacity: 0.38; }
+.cap.cs-karaoke .kw { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; }
+
+/* minimal: calm sentence case, light weight, no pop (Dan Koe / Ali Abdaal calm talks) */
+.cap.cs-minimal { font-family: "Montserrat", sans-serif; font-weight: 600; font-size: 56px; line-height: 1.22;
+  letter-spacing: 0; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,0.8), 0 1px 3px rgba(0,0,0,0.7); padding: 0 110px; }
+.cap.cs-minimal .kw { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; font-size: 1.25em; color: #fff; }
+
+/* reveal: typewriter feel, each word appears as spoken on its own dark chip */
+.cap.cs-reveal { font-family: "Glacial Indifference", "Montserrat", sans-serif; font-weight: 700; font-size: 58px; color: #fff; text-shadow: none; }
+.cap.cs-reveal .w { opacity: 0; background: rgba(12,10,8,0.66); border-radius: 14px; padding: 4px 16px 10px; margin: 4px 0; }
+
+/* neon: single accent glow (static glow, colour change tweened) */
+.cap.cs-neon { font-family: "League Spartan", "Montserrat", sans-serif; font-weight: 700; font-size: 76px; line-height: 1.04;
+  text-transform: uppercase; color: #fff; text-shadow: 0 0 18px rgba(57,243,255,0.75), 0 0 4px rgba(57,243,255,0.9), 0 4px 10px rgba(0,0,0,0.6); }
+.cap.cs-neon .kw { font-family: "League Spartan", "Montserrat", sans-serif; font-style: normal; font-weight: 700; font-size: 1em; color: #ff4fd8; }

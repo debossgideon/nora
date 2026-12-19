@@ -1,0 +1,102 @@
+{
+ "transcript": "check/transcript.json",
+ "corrections": {
+  "K.@21.39": "Okay.",
+  "Where@31.14": "We're",
+  "man?@31.78": "man.",
+  "out?@34.98": "out.",
+  "May@52.07": "meal,",
+  "Way@47.43": "Where",
+  "out.@47.67": "else?",
+  "like@4.48": "right,"
+ },
+ "keywords": [
+  "marriage",
+  "welcoming",
+  "nagging",
+  "attention",
+  "home"
+ ],
+ "hookTitle": {
+  "start": 0.05,
+  "end": 5.3,
+  "plain": "3 things men",
+  "accent": "need",
+  "caps": "IN A MARRIAGE",
+  "pill": "YOUNG MONEY SAYS"
+ },
+ "sections": [
+  {
+   "at": 5.76,
+   "dur": 3.4,
+   "label": "Number one",
+   "title": "Respect"
+  },
+  {
+   "at": 17.71,
+   "dur": 3.5,
+   "label": "Number two",
+   "title": "Peace of mind"
+  },
+  {
+   "at": 50.31,
+   "dur": 2.3,
+   "label": "Number three",
+   "title": "Food"
+  }
+ ],
+ "emphasis": [
+  {
+   "from": 10.8,
+   "to": 12.5,
+   "lead": "For me, respect is",
+   "big": "nonnegotiable"
+  },
+  {
+   "from": 45.43,
+   "to": 47.35,
+   "lead": "Where I'll be treated like",
+   "big": "a king"
+  }
+ ],
+ "commentCard": {
+  "at": 47.45,
+  "dur": 2.75,
+  "text": "RESPECT",
+  "who": "@pamtechmedia"
+ },
+ "fx": [
+  {
+   "type": "badge",
+   "id": "b0",
+   "at": 25.3,
+   "until": 29.1,
+   "text": "Respect, but no peace at home",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b1",
+   "at": 33.4,
+   "until": 35.3,
+   "text": "So he will not go out",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b2",
+   "at": 38.3,
+   "until": 40.8,
+   "text": "Someone wants his attention",
+   "y": 900,
+   "x": 0
+  }
+ ],
+ "outro": {
+  "at": 52.88,
+  "handle": "@pamtechmedia",
+  "tagline": "Respect goes both ways"
+ }
+}

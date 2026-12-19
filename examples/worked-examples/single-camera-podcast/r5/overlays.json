@@ -1,0 +1,153 @@
+{
+ "transcript": "check/transcript.json",
+ "corrections": {},
+ "keywords": [
+  "mother",
+  "father",
+  "society",
+  "pregnant",
+  "emotional",
+  "responsibility",
+  "credit",
+  "hustle"
+ ],
+ "hookTitle": {
+  "start": 0.05,
+  "end": 4.3,
+  "plain": "A father's",
+  "accent": "love",
+  "caps": "VS A MOTHER'S LOVE",
+  "pill": "WHO LOVES MORE?"
+ },
+ "sections": [
+  {
+   "at": 39.26,
+   "dur": 3.9,
+   "label": "Women express love",
+   "title": "By how they feel"
+  },
+  {
+   "at": 48.5,
+   "dur": 3.6,
+   "label": "Men show it",
+   "title": "Differently"
+  }
+ ],
+ "emphasis": [
+  {
+   "from": 5.2,
+   "to": 7.95,
+   "lead": "The love of a father is",
+   "big": "stronger"
+  },
+  {
+   "from": 44.98,
+   "to": 46.85,
+   "lead": "Men actually",
+   "big": "love more"
+  },
+  {
+   "from": 74.5,
+   "to": 76.55,
+   "lead": "Children grow up hating",
+   "big": "their fathers"
+  },
+  {
+   "from": 87.01,
+   "to": 90.3,
+   "lead": "Your mother",
+   "big": "never told you"
+  }
+ ],
+ "commentCard": {
+  "at": 84.5,
+  "dur": 2.450000000000003,
+  "text": "DAD",
+  "who": "@pamtechmedia"
+ },
+ "fx": [
+  {
+   "type": "badge",
+   "id": "b17",
+   "at": 9.2,
+   "until": 11,
+   "text": "Host: both are strong",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b18",
+   "at": 17.4,
+   "until": 19,
+   "text": "9 months pregnant?",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b19",
+   "at": 19.6,
+   "until": 21.9,
+   "text": "In the delivery room?",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b20",
+   "at": 34.7,
+   "until": 38.35,
+   "text": "Host: “I don't believe it”",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b21",
+   "at": 57.76,
+   "until": 59.8,
+   "text": "He provides",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b22",
+   "at": 70.9,
+   "until": 73.5,
+   "text": "She gets the credit",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "card",
+   "id": "why",
+   "at": 78.5,
+   "until": 84.4,
+   "title": "Why he's out there",
+   "lines": [
+    {
+     "at": 80.2,
+     "text": "So you can feed",
+     "check": true
+    },
+    {
+     "at": 81.2,
+     "text": "A better life",
+     "check": true
+    },
+    {
+     "at": 82.2,
+     "text": "School",
+     "check": true
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": 90.14,
+  "handle": "@pamtechmedia",
+  "tagline": "Call your dad"
+ }
+}

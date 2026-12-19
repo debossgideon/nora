@@ -1,0 +1,26 @@
+{
+  "source": "/path/to/IMG_8715.MOV",
+  "output": { "width": 1080, "height": 1920, "fps": 30 },
+  "audioFadeSec": 0.02,
+  "segments": [
+    { "beat": "HOOK 1 call-out", "in": 96.75, "out": 99.98 },
+    { "beat": "HOOK 2 promise", "in": 1.5, "out": 5.76 },
+    { "beat": "MSG stakes", "in": 29.1, "out": 32.3 },
+    { "beat": "MSG stakes", "in": 32.62, "out": 37.45 },
+    { "beat": "MSG frustration", "in": 38.8, "out": 42.06 },
+    { "beat": "MSG frustration", "in": 42.46, "out": 45.3 },
+    { "beat": "MSG frustration", "in": 55.42, "out": 58.48 },
+    { "beat": "MSG story", "in": 66.11, "out": 69.39 },
+    { "beat": "MSG story", "in": 73.79, "out": 78.67 },
+    { "beat": "MSG story", "in": 81.15, "out": 83.47 },
+    { "beat": "MSG turn", "in": 90.11, "out": 96.8 },
+    { "beat": "MSG lesson 1", "in": 104.45, "out": 108.62 },
+    { "beat": "MSG lesson 1", "in": 113.55, "out": 117.39 },
+    { "beat": "MSG lesson 1", "in": 120.2, "out": 125.72 },
+    { "beat": "MSG lesson 2", "in": 128.72, "out": 130.6 },
+    { "beat": "MSG lesson 2", "in": 144.42, "out": 147.96 },
+    { "beat": "MSG lesson 2", "in": 149.6, "out": 157.48 },
+    { "beat": "END release", "in": 163.8, "out": 166.44 },
+    { "beat": "END subtle hook", "in": 173.8, "out": 179.4 }
+  ]
+}

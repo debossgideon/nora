@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Liquidity</title>
+<script src="public/vendor/gsap.min.js"></script>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/jsm/" } }
+</script>
+<style>
+@font-face { font-family: "Montserrat"; font-weight: 700; src: url("public/fonts/Montserrat-Bold.otf"); }
+@font-face { font-family: "Montserrat"; font-weight: 900; src: url("public/fonts/Montserrat-Black.otf"); }
+html, body { margin: 0; background: #07132e; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "Montserrat"; color: #fff; }
+#gl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.shade { position: absolute; left: 0; right: 0; top: 0; height: 620px; background: linear-gradient(#050d22cc, #050d2200); }
+#title { position: absolute; left: 96px; top: 236px; }
+#kicker { font-weight: 700; font-size: 31px; letter-spacing: 6px; color: #ffd019; }
+#word { font-weight: 900; font-size: 122px; letter-spacing: -5px; line-height: 1.1; color: #f4f1ea; text-shadow: 0 4px 24px #0008; }
+#word i { font-style: normal; color: #ffd019; }
+#chipwrap { position: absolute; left: 0; right: 0; top: 236px; display: flex; justify-content: center; }
+#chip { background: #f04a12; border-radius: 16px; padding: 16px 32px; font-weight: 900; font-size: 58px; line-height: 1; opacity: 0; box-shadow: 0 8px 30px #0006; display: flex; align-items: center; gap: 22px; }
+#chip small { font-size: 34px; letter-spacing: 2px; font-weight: 900; }
+#mult { display: inline-block; min-width: 92px; text-align: left; }
+.line { position: absolute; left: 0; right: 0; top: 1424px; display: flex; justify-content: center; gap: 8px; opacity: 0; }
+.w { position: relative; padding: 9px 16px 11px; font-weight: 700; font-size: 60px; line-height: 1.1; opacity: 0; white-space: nowrap; }
+.w b { position: absolute; inset: 0; border-radius: 14px; background: #1f6fe8; opacity: 0; }
+.w.hot b { background: #e04410; }
+.w span { position: relative; text-shadow: 0 2px 10px #000a, 0 0 3px #0008; }
+#film { position: absolute; inset: 0; overflow: hidden; background: #000; }
+#dim { position: absolute; inset: 0; background: #050a16; opacity: 0; }
+#end { position: absolute; left: 0; right: 0; top: 780px; display: flex; flex-direction: column; align-items: center; gap: 26px; }
+#endword { font-weight: 900; font-size: 112px; letter-spacing: -4px; line-height: 1.1; color: #f4f1ea; opacity: 0; }
+#endword i { font-style: normal; color: #ffd019; }
+#endhandle { font-weight: 700; font-size: 46px; color: #ffd019; opacity: 0; }
+#endnote { font-weight: 700; font-size: 24px; letter-spacing: 2px; color: #c9d3e6; opacity: 0; }
+.white { position: absolute; inset: 0; background: #f6f9ff; opacity: 0; }
+.chipw { position: absolute; left: 0; right: 0; top: 236px; display: flex; justify-content: center; opacity: 0; }
+.chip2 { border-radius: 16px; padding: 16px 32px; font-weight: 900; font-size: 58px; line-height: 1; display: flex; align-items: center; gap: 22px; box-shadow: 0 8px 30px #0006; min-height: 58px; }
+.chip2 small { font-size: 36px; letter-spacing: 2px; }
+.pin { position: absolute; left: 0; top: 0; width: 0; height: 0; opacity: 0; }
+.pl { position: absolute; bottom: 6px; white-space: nowrap; border-left: 6px solid; padding: 8px 16px 8px 14px; font-weight: 700; font-size: 32px; letter-spacing: 3px; line-height: 1.1; color: #fff; background: #0a1630cc; border-radius: 4px 10px 10px 4px; }
+.pin.big .pl { font-weight: 900; font-size: 40px; letter-spacing: 0; }
+.ps { position: absolute; left: -2px; top: 0; width: 4px; }
+.pd { position: absolute; left: -9px; top: 100%; width: 10px; height: 10px; border: 4px solid; border-radius: 50%; background: #fff; display: none; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="75">
+  <div id="film"><canvas id="gl" width="1080" height="1920"></canvas><div class="shade" id="shade"></div><div id="dim"></div></div>
+  <div id="over"></div>
+  <div id="title"><div id="kicker">CRYPTO, MADE SIMPLE</div><div id="word">Liquidity<i>.</i></div></div>
+  <div id="chipwrap"><div id="chip"><small>APPLE PRICE</small><span id="mult">x1.0</span></div></div>
+  <div id="caps"></div>
+  <div id="end">
+    <div id="endword">Liquidity<i>.</i></div>
+    <div id="endhandle">@pamtechmedia</div>
+    <div id="endnote">EDUCATION, NOT FINANCIAL ADVICE</div>
+  </div>
+</div>
+<script>
+/*WORDS*/const WORDS = [{"text": "This", "start": 0, "end": 0.16}, {"text": "basket", "start": 0.16, "end": 0.56}, {"text": "swaps", "start": 0.56, "end": 0.96}, {"text": "crypto", "start": 0.96, "end": 1.44}, {"text": "all", "start": 1.44, "end": 1.68}, {"text": "day,", "start": 1.68, "end": 2.24}, {"text": "and", "start": 2.24, "end": 2.32}, {"text": "nobody's", "start": 2.32, "end": 2.88}, {"text": "running", "start": 2.88, "end": 3.12}, {"text": "the", "start": 3.12, "end": 3.2}, {"text": "stall.", "start": 3.2, "end": 3.84}, {"text": "People", "start": 3.84, "end": 4.08}, {"text": "filled", "start": 4.08, "end": 4.4}, {"text": "it", "start": 4.4, "end": 4.56}, {"text": "with", "start": 4.56, "end": 4.72}, {"text": "their", "start": 4.72, "end": 4.88}, {"text": "own", "start": 4.88, "end": 5.04}, {"text": "coins,", "start": 5.04, "end": 5.76}, {"text": "and", "start": 5.84, "end": 6}, {"text": "every", "start": 6, "end": 6.24}, {"text": "swap", "start": 6.24, "end": 6.56}, {"text": "pays", "start": 6.56, "end": 6.88}, {"text": "them.", "start": 6.88, "end": 7.36}, {"text": "So", "start": 7.36, "end": 7.6}, {"text": "what", "start": 7.6, "end": 7.84}, {"text": "happens", "start": 7.84, "end": 8.16}, {"text": "when", "start": 8.16, "end": 8.4}, {"text": "one", "start": 8.4, "end": 8.64}, {"text": "coin", "start": 8.64, "end": 8.96}, {"text": "suddenly", "start": 8.96, "end": 9.36}, {"text": "jumps", "start": 9.36, "end": 9.76}, {"text": "to", "start": 9.76, "end": 9.92}, {"text": "four", "start": 9.92, "end": 10.16}, {"text": "times", "start": 10.16, "end": 10.48}, {"text": "the", "start": 10.48, "end": 10.64}, {"text": "price?", "start": 10.64, "end": 11.2}, {"text": "But", "start": 11.2, "end": 11.44}, {"text": "first,", "start": 11.44, "end": 11.92}, {"text": "let's", "start": 11.92, "end": 12.08}, {"text": "see", "start": 12.08, "end": 12.24}, {"text": "how", "start": 12.24, "end": 12.4}, {"text": "it", "start": 12.4, "end": 12.48}, {"text": "works.", "start": 12.48, "end": 13.04}, {"text": "Say", "start": 13.04, "end": 13.36}, {"text": "apples", "start": 13.36, "end": 13.76}, {"text": "are", "start": 13.76, "end": 14}, {"text": "one", "start": 14, "end": 14.16}, {"text": "coin", "start": 14.16, "end": 14.48}, {"text": "and", "start": 14.48, "end": 14.8}, {"text": "oranges", "start": 14.8, "end": 15.2}, {"text": "are", "start": 15.2, "end": 15.44}, {"text": "another.", "start": 15.44, "end": 15.68}, {"text": "You", "start": 16.215, "end": 16.455}, {"text": "have", "start": 16.455, "end": 16.615}, {"text": "an", "start": 16.615, "end": 16.775}, {"text": "apple.", "start": 16.775, "end": 17.255}, {"text": "You", "start": 17.255, "end": 17.335}, {"text": "want", "start": 17.335, "end": 17.575}, {"text": "an", "start": 17.575, "end": 17.735}, {"text": "orange,", "start": 17.735, "end": 18.375}, {"text": "but", "start": 18.375, "end": 18.535}, {"text": "there's", "start": 18.535, "end": 18.775}, {"text": "nobody", "start": 18.775, "end": 19.095}, {"text": "to", "start": 19.095, "end": 19.335}, {"text": "trade", "start": 19.335, "end": 19.575}, {"text": "with.", "start": 19.575, "end": 20.055}, {"text": "So", "start": 20.055, "end": 20.215}, {"text": "you", "start": 20.215, "end": 20.375}, {"text": "drop", "start": 20.375, "end": 20.535}, {"text": "your", "start": 20.535, "end": 20.775}, {"text": "apple", "start": 20.775, "end": 20.935}, {"text": "in", "start": 20.935, "end": 21.095}, {"text": "the", "start": 21.095, "end": 21.255}, {"text": "basket,", "start": 21.255, "end": 21.895}, {"text": "and", "start": 21.975, "end": 22.055}, {"text": "out", "start": 22.055, "end": 22.375}, {"text": "comes", "start": 22.375, "end": 22.615}, {"text": "an", "start": 22.615, "end": 22.775}, {"text": "orange.", "start": 22.775, "end": 23.415}, {"text": "A", "start": 23.735, "end": 23.975}, {"text": "small", "start": 23.975, "end": 24.295}, {"text": "program", "start": 24.295, "end": 24.695}, {"text": "called", "start": 24.695, "end": 25.015}, {"text": "a", "start": 25.015, "end": 25.175}, {"text": "smart", "start": 25.175, "end": 25.495}, {"text": "contract", "start": 25.495, "end": 26.055}, {"text": "handles", "start": 26.055, "end": 26.615}, {"text": "the", "start": 26.615, "end": 26.775}, {"text": "swap.", "start": 26.775, "end": 27.415}, {"text": "Each", "start": 27.415, "end": 27.655}, {"text": "swap", "start": 27.655, "end": 27.975}, {"text": "leaves", "start": 27.975, "end": 28.215}, {"text": "a", "start": 28.215, "end": 28.375}, {"text": "small", "start": 28.375, "end": 28.615}, {"text": "fee,", "start": 28.615, "end": 28.855}, {"text": "often", "start": 29.23, "end": 29.55}, {"text": "around", "start": 29.55, "end": 29.95}, {"text": "0.3%.", "start": 29.95, "end": 31.39}, {"text": "You", "start": 31.55, "end": 31.71}, {"text": "might", "start": 31.71, "end": 31.87}, {"text": "think", "start": 31.87, "end": 32.03}, {"text": "a", "start": 32.03, "end": 32.27}, {"text": "company", "start": 32.27, "end": 32.51}, {"text": "filled", "start": 32.51, "end": 32.91}, {"text": "the", "start": 32.91, "end": 33.07}, {"text": "basket,", "start": 33.07, "end": 33.71}, {"text": "but", "start": 33.95, "end": 34.11}, {"text": "in", "start": 34.11, "end": 34.27}, {"text": "many", "start": 34.27, "end": 34.43}, {"text": "pools,", "start": 34.43, "end": 35.07}, {"text": "anyone", "start": 35.07, "end": 35.47}, {"text": "can.", "start": 35.47, "end": 36.03}, {"text": "They're", "start": 36.27, "end": 36.51}, {"text": "called", "start": 36.51, "end": 36.75}, {"text": "liquidity", "start": 36.75, "end": 37.31}, {"text": "providers,", "start": 37.31, "end": 38.03}, {"text": "and", "start": 38.03, "end": 38.19}, {"text": "they", "start": 38.19, "end": 38.35}, {"text": "split", "start": 38.35, "end": 38.67}, {"text": "the", "start": 38.67, "end": 38.83}, {"text": "fees", "start": 38.83, "end": 39.07}, {"text": "by", "start": 39.07, "end": 39.31}, {"text": "how", "start": 39.31, "end": 39.47}, {"text": "much", "start": 39.47, "end": 39.71}, {"text": "they", "start": 39.71, "end": 39.87}, {"text": "put", "start": 39.87, "end": 40.03}, {"text": "in.", "start": 40.03, "end": 40.51}, {"text": "Now", "start": 40.51, "end": 40.75}, {"text": "the", "start": 40.75, "end": 40.91}, {"text": "tricky", "start": 40.91, "end": 41.23}, {"text": "part.", "start": 41.23, "end": 41.47}, {"text": "You", "start": 41.715, "end": 42.035}, {"text": "add", "start": 42.035, "end": 42.275}, {"text": "100", "start": 42.275, "end": 42.755}, {"text": "apples", "start": 42.755, "end": 43.075}, {"text": "and", "start": 43.075, "end": 43.315}, {"text": "100", "start": 43.315, "end": 43.795}, {"text": "oranges", "start": 43.795, "end": 44.435}, {"text": "worth", "start": 44.435, "end": 44.755}, {"text": "a", "start": 44.755, "end": 44.915}, {"text": "dollar", "start": 44.915, "end": 45.235}, {"text": "each.", "start": 45.235, "end": 45.795}, {"text": "Then", "start": 46.035, "end": 46.195}, {"text": "apples", "start": 46.195, "end": 46.595}, {"text": "jump", "start": 46.595, "end": 46.995}, {"text": "to", "start": 46.995, "end": 47.155}, {"text": "$4.", "start": 47.155, "end": 48.035}, {"text": "Traders", "start": 48.115, "end": 48.595}, {"text": "rush", "start": 48.595, "end": 48.835}, {"text": "in", "start": 48.835, "end": 48.995}, {"text": "for", "start": 48.995, "end": 49.155}, {"text": "the", "start": 49.155, "end": 49.315}, {"text": "cheap", "start": 49.315, "end": 49.555}, {"text": "apples", "start": 49.555, "end": 50.035}, {"text": "and", "start": 50.035, "end": 50.355}, {"text": "leave", "start": 50.355, "end": 50.595}, {"text": "oranges", "start": 50.595, "end": 51.155}, {"text": "behind.", "start": 51.155, "end": 51.715}, {"text": "Now", "start": 52.115, "end": 52.355}, {"text": "your", "start": 52.355, "end": 52.515}, {"text": "share", "start": 52.515, "end": 52.835}, {"text": "is", "start": 52.835, "end": 52.995}, {"text": "50", "start": 52.995, "end": 53.395}, {"text": "apples", "start": 53.395, "end": 53.715}, {"text": "and", "start": 53.715, "end": 53.955}, {"text": "200", "start": 53.955, "end": 54.435}, {"text": "oranges.", "start": 54.435, "end": 55.155}, {"text": "That's", "start": 55.235, "end": 55.555}, {"text": "$400.", "start": 55.555, "end": 56.435}, {"text": "If", "start": 56.73, "end": 56.97}, {"text": "you'd", "start": 56.97, "end": 57.21}, {"text": "kept", "start": 57.21, "end": 57.37}, {"text": "your", "start": 57.37, "end": 57.53}, {"text": "fruit", "start": 57.53, "end": 57.77}, {"text": "at", "start": 57.77, "end": 57.93}, {"text": "home,", "start": 57.93, "end": 58.33}, {"text": "you'd", "start": 58.33, "end": 58.57}, {"text": "have", "start": 58.57, "end": 58.73}, {"text": "500.", "start": 58.73, "end": 59.61}, {"text": "That", "start": 59.61, "end": 59.85}, {"text": "gap", "start": 59.85, "end": 60.17}, {"text": "is", "start": 60.17, "end": 60.41}, {"text": "called", "start": 60.41, "end": 60.57}, {"text": "impermanent", "start": 60.57, "end": 61.29}, {"text": "loss.", "start": 61.29, "end": 61.93}, {"text": "It", "start": 62.09, "end": 62.25}, {"text": "shrinks", "start": 62.25, "end": 62.65}, {"text": "if", "start": 62.65, "end": 62.81}, {"text": "the", "start": 62.81, "end": 62.97}, {"text": "price", "start": 62.97, "end": 63.21}, {"text": "comes", "start": 63.21, "end": 63.53}, {"text": "back,", "start": 63.53, "end": 63.93}, {"text": "and", "start": 63.93, "end": 64.09}, {"text": "fees", "start": 64.09, "end": 64.41}, {"text": "can", "start": 64.41, "end": 64.65}, {"text": "help", "start": 64.65, "end": 64.81}, {"text": "cover", "start": 64.81, "end": 65.13}, {"text": "it,", "start": 65.13, "end": 65.37}, {"text": "but", "start": 65.37, "end": 65.53}, {"text": "not", "start": 65.53, "end": 65.69}, {"text": "always.", "start": 65.69, "end": 66.33}, {"text": "Next", "start": 66.41, "end": 66.73}, {"text": "time", "start": 66.73, "end": 66.89}, {"text": "you", "start": 66.89, "end": 67.05}, {"text": "swap", "start": 67.05, "end": 67.37}, {"text": "a", "start": 67.37, "end": 67.53}, {"text": "coin,", "start": 67.53, "end": 68.01}, {"text": "picture", "start": 68.01, "end": 68.33}, {"text": "a", "start": 68.33, "end": 68.49}, {"text": "basket", "start": 68.49, "end": 68.97}, {"text": "filled", "start": 68.97, "end": 69.37}, {"text": "by", "start": 69.37, "end": 69.61}, {"text": "strangers", "start": 69.61, "end": 70.09}, {"text": "earning", "start": 70.09, "end": 70.49}, {"text": "a", "start": 70.49, "end": 70.65}, {"text": "tiny", "start": 70.65, "end": 70.97}, {"text": "tip.", "start": 70.97, "end": 71.45}, {"text": "That's", "start": 71.45, "end": 71.69}, {"text": "liquidity.", "start": 71.69, "end": 72.17}];/*END*/
+const END = 75;
+const HOT = [[7.3, 11.15], [46, 51.6], [59.5, 62.05], [65.3, 66.3]]; // orange captions: price jump and loss
+const isHot = (s) => HOT.some(([a, b]) => s >= a && s < b);
+const tl = gsap.timeline({ paused: true });
+
+// Title: on screen from frame 1, leaves as the people arrive.
+tl.fromTo("#title", { opacity: 1, y: 0 }, { opacity: 0, y: -24, duration: 0.35, ease: "power2.in", immediateRender: false }, 3.5);
+
+// Captions: words build as spoken; the current word is boxed.
+const lines = [];
+for (const w of WORDS) {
+  const cur = lines[lines.length - 1];
+  const chars = cur ? cur.reduce((n, x) => n + x.text.length + 1, 0) : 0;
+  const ended = cur && /[.,?!]$/.test(cur[cur.length - 1].text);
+  if (!cur || ended || cur.length >= 4 || chars + w.text.length > 21) lines.push([w]);
+  else cur.push(w);
+}
+const caps = document.getElementById("caps");
+lines.forEach((line, li) => {
+  const el = document.createElement("div");
+  el.className = "line";
+  caps.appendChild(el);
+  const next = lines[li + 1];
+  const out = Math.min(next ? next[0].start : END, line[line.length - 1].end + 0.35);
+  tl.set(el, { opacity: 1 }, line[0].start).set(el, { opacity: 0 }, out);
+  line.forEach((w, i) => {
+    const s = document.createElement("div");
+    s.className = "w" + (isHot(w.start) ? " hot" : "");
+    s.innerHTML = "<b></b><span></span>";
+    s.querySelector("span").textContent = w.text;
+    el.appendChild(s);
+    const box = s.querySelector("b");
+    tl.fromTo(s, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.1, ease: "power2.out" }, w.start);
+    tl.set(box, { opacity: 1 }, w.start);
+    tl.set(box, { opacity: 0 }, line[i + 1] ? line[i + 1].start : Math.max(w.end, w.start + 0.2));
+  });
+});
+
+// Price chip: counts x1 to x4 as the line says it.
+const price = { v: 1 }, mult = document.getElementById("mult");
+tl.fromTo("#chip", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 8.96);
+tl.fromTo(price, { v: 1 }, { v: 4, duration: 0.95, ease: "power2.inOut", onUpdate: () => { mult.textContent = "x" + price.v.toFixed(1); } }, 9.36);
+tl.fromTo("#chip", { opacity: 1 }, { opacity: 0, duration: 0.2, immediateRender: false }, 10.95);
+
+// Sign-off: the film shrinks into a phone, then the end card.
+tl.fromTo("#film", { scale: 1, borderRadius: "0px", boxShadow: "0 0 0 0px #f4f1ea" }, { scale: 0.62, borderRadius: "96px", boxShadow: "0 0 0 16px #f4f1ea", duration: 0.6, ease: "power3.inOut" }, 71.35);
+tl.fromTo("#dim", { opacity: 0 }, { opacity: 0.86, duration: 0.6 }, 71.6);
+tl.fromTo("#caps", { opacity: 1 }, { opacity: 0, duration: 0.1 }, 71.4);
+tl.fromTo("#endword", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.6)" }, 71.69);
+tl.fromTo("#endhandle", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 72.2);
+tl.fromTo("#endnote", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 72.6);
+tl.set({}, {}, END);
+window.__timelines["main"] = tl;
+</script>
+<script type="module">
+import { buildFilm } from "./scene.js";
+const renderAt = buildFilm(document.getElementById("gl"), document.getElementById("over"));
+window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
+renderAt(window.__hfThreeTime || 0);
+</script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+{
+ "source": "../source.mov",
+ "output": {
+  "width": 2160,
+  "height": 3840,
+  "fps": 30
+ },
+ "audioFadeSec": 0.02,
+ "segments": [
+  {
+   "beat": "speech",
+   "in": 129.81,
+   "out": 131.9
+  },
+  {
+   "beat": "speech",
+   "in": 132.1,
+   "out": 133.45
+  },
+  {
+   "beat": "speech",
+   "in": 133.68,
+   "out": 134.25
+  },
+  {
+   "beat": "speech",
+   "in": 134.83,
+   "out": 137.41
+  },
+  {
+   "beat": "speech",
+   "in": 137.61,
+   "out": 140.07
+  },
+  {
+   "beat": "speech",
+   "in": 140.45,
+   "out": 141.76
+  },
+  {
+   "beat": "speech",
+   "in": 141.91,
+   "out": 142.85
+  },
+  {
+   "beat": "speech",
+   "in": 143.22,
+   "out": 146.32
+  },
+  {
+   "beat": "speech",
+   "in": 146.51,
+   "out": 147.9
+  },
+  {
+   "beat": "speech",
+   "in": 148.08,
+   "out": 148.75
+  },
+  {
+   "beat": "speech",
+   "in": 148.99,
+   "out": 149.27
+  },
+  {
+   "beat": "speech",
+   "in": 149.5,
+   "out": 150.09
+  },
+  {
+   "beat": "speech",
+   "in": 150.3,
+   "out": 150.59
+  },
+  {
+   "beat": "speech",
+   "in": 151.76,
+   "out": 154.3
+  },
+  {
+   "beat": "speech",
+   "in": 154.4,
+   "out": 156.77
+  },
+  {
+   "beat": "speech",
+   "in": 157.18,
+   "out": 159.72
+  },
+  {
+   "beat": "speech",
+   "in": 160.2,
+   "out": 160.92
+  },
+  {
+   "beat": "speech",
+   "in": 161.46,
+   "out": 163.75
+  },
+  {
+   "beat": "speech",
+   "in": 164.19,
+   "out": 164.96
+  },
+  {
+   "beat": "speech",
+   "in": 165.53,
+   "out": 168.19
+  },
+  {
+   "beat": "speech",
+   "in": 168.3,
+   "out": 168.71
+  },
+  {
+   "beat": "speech",
+   "in": 169.33,
+   "out": 170.51
+  },
+  {
+   "beat": "speech",
+   "in": 170.98,
+   "out": 171.55
+  },
+  {
+   "beat": "speech",
+   "in": 171.88,
+   "out": 172.56
+  },
+  {
+   "beat": "speech",
+   "in": 172.71,
+   "out": 173.72
+  },
+  {
+   "beat": "speech",
+   "in": 173.89,
+   "out": 174.27
+  },
+  {
+   "beat": "speech",
+   "in": 174.55,
+   "out": 174.84
+  },
+  {
+   "beat": "speech",
+   "in": 175.67,
+   "out": 176.61
+  },
+  {
+   "beat": "speech",
+   "in": 176.74,
+   "out": 177.2
+  },
+  {
+   "beat": "speech",
+   "in": 177.33,
+   "out": 180.26
+  },
+  {
+   "beat": "speech",
+   "in": 180.48,
+   "out": 182.48
+  },
+  {
+   "beat": "speech",
+   "in": 182.59,
+   "out": 184.23
+  },
+  {
+   "beat": "speech",
+   "in": 184.41,
+   "out": 188.08
+  },
+  {
+   "beat": "speech",
+   "in": 188.45,
+   "out": 189.31
+  },
+  {
+   "beat": "speech",
+   "in": 189.68,
+   "out": 191.82
+  },
+  {
+   "beat": "speech",
+   "in": 191.92,
+   "out": 193.77
+  },
+  {
+   "beat": "speech",
+   "in": 194.4,
+   "out": 195.46
+  },
+  {
+   "beat": "speech",
+   "in": 195.77,
+   "out": 198.15
+  },
+  {
+   "beat": "speech",
+   "in": 198.37,
+   "out": 199.76
+  },
+  {
+   "beat": "speech",
+   "in": 200,
+   "out": 202.25
+  },
+  {
+   "beat": "speech",
+   "in": 202.55,
+   "out": 205.48
+  },
+  {
+   "beat": "speech",
+   "in": 205.57,
+   "out": 206.64
+  },
+  {
+   "beat": "speech",
+   "in": 206.76,
+   "out": 208.41
+  },
+  {
+   "beat": "speech",
+   "in": 208.63,
+   "out": 209.06
+  },
+  {
+   "beat": "speech",
+   "in": 209.19,
+   "out": 212.68
+  }
+ ],
+ "holdSec": 2.6
+}

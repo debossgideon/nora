@@ -1,0 +1,148 @@
+{
+ "transcript": "check/transcript.json",
+ "corrections": {
+  "like@4.88": "right,",
+  "not@32.53": "nagging",
+  "getting@32.69": "",
+  "He@33.09": "You",
+  "Were@34.05": "",
+  "coming@34.21": "welcoming",
+  "out?@38.21": "out.",
+  "Way@51.24": "Where",
+  "out.@51.56": "else?",
+  "may@56.14": "meal,"
+ },
+ "keywords": [
+  "marriage",
+  "welcoming",
+  "nagging",
+  "attention",
+  "home",
+  "boundaries",
+  "meetings"
+ ],
+ "hookTitle": {
+  "start": 0.05,
+  "end": 5.4,
+  "plain": "3 things men",
+  "accent": "need",
+  "caps": "IN A MARRIAGE",
+  "pill": "YOUNG MONEY SAYS"
+ },
+ "sections": [
+  {
+   "at": 6.4,
+   "dur": 3.5,
+   "label": "Number one",
+   "title": "Respect"
+  },
+  {
+   "at": 19.95,
+   "dur": 2.9,
+   "label": "Number two",
+   "title": "Peace of mind"
+  },
+  {
+   "at": 54.14,
+   "dur": 2.61,
+   "label": "Number three",
+   "title": "Food"
+  },
+  {
+   "at": 63.74,
+   "dur": 3.56,
+   "label": "And the men should",
+   "title": "Be principled"
+  },
+  {
+   "at": 78,
+   "dur": 3.4,
+   "label": "Don't keep things",
+   "title": "To yourself"
+  }
+ ],
+ "emphasis": [
+  {
+   "from": 12.08,
+   "to": 13.65,
+   "lead": "For me, respect is",
+   "big": "nonnegotiable"
+  },
+  {
+   "from": 49.24,
+   "to": 51.2,
+   "lead": "Where I'll be treated like",
+   "big": "a king"
+  },
+  {
+   "from": 82.76,
+   "to": 84.2,
+   "lead": "They should express",
+   "big": "themselves"
+  },
+  {
+   "from": 85,
+   "to": 86.15,
+   "lead": "Communicate with",
+   "big": "your wife"
+  }
+ ],
+ "commentCard": {
+  "at": 51.3,
+  "dur": 2.7,
+  "text": "RESPECT",
+  "who": "@degxifi"
+ },
+ "fx": [
+  {
+   "type": "badge",
+   "id": "b0",
+   "at": 28.2,
+   "until": 31.9,
+   "text": "Respect, but no peace at home",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b1",
+   "at": 36.5,
+   "until": 38.6,
+   "text": "So he will not go out",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b2",
+   "at": 41.56,
+   "until": 44.3,
+   "text": "Someone wants his attention",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b3",
+   "at": 67.98,
+   "until": 69.6,
+   "text": "Have boundaries",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b4",
+   "at": 73.2,
+   "until": 77.3,
+   "text": "Talk to her first",
+   "y": 900,
+   "x": 0
+  }
+ ],
+ "outro": {
+  "at": 87.27,
+  "handle": "@degxifi",
+  "tagline": "Respect goes both ways"
+ }
+}

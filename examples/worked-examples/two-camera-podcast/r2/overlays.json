@@ -1,0 +1,126 @@
+{
+ "transcript": "check/transcript.json",
+ "corrections": {
+  "starting...@64.89": "starting.",
+  "They@89.25": "An"
+ },
+ "keywords": [
+  "bachelors",
+  "married",
+  "searching",
+  "commitment",
+  "career",
+  "marry",
+  "successful",
+  "female"
+ ],
+ "hookTitle": {
+  "start": 0.05,
+  "end": 5.1,
+  "plain": "Young, rich &",
+  "accent": "unmarried",
+  "caps": "WHY SO MANY?",
+  "pill": "BACHELORS IN NIGERIA"
+ },
+ "sections": [
+  {
+   "at": 51.11,
+   "dur": 3.49,
+   "label": "One reason:",
+   "title": "The ladies"
+  },
+  {
+   "at": 75.72,
+   "dur": 4.68,
+   "label": "Their parents:",
+   "title": "Built together"
+  }
+ ],
+ "emphasis": [
+  {
+   "from": 55.69,
+   "to": 59.4,
+   "lead": "Marriage as a means to",
+   "big": "escape poverty"
+  },
+  {
+   "from": 70.83,
+   "to": 72.7,
+   "lead": "For me, I will",
+   "big": "blame them"
+  },
+  {
+   "from": 83.89,
+   "to": 86.1,
+   "lead": "Nobody wants someone they'll",
+   "big": "build with"
+  }
+ ],
+ "commentCard": {
+  "at": 86.4,
+  "dur": 5.5,
+  "text": "BUILD",
+  "who": "@degxifi"
+ },
+ "fx": [
+  {
+   "type": "badge",
+   "id": "b5",
+   "at": 22.2,
+   "until": 24.5,
+   "text": "So many bachelors. Why?",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b6",
+   "at": 29.24,
+   "until": 31.4,
+   "text": "3 girlfriends",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b7",
+   "at": 34.45,
+   "until": 36.3,
+   "text": "Running from commitment?",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b8",
+   "at": 38.77,
+   "until": 40,
+   "text": "Or just need time?",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b9",
+   "at": 63.37,
+   "until": 66.1,
+   "text": "“Just starting”? Not interested",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b10",
+   "at": 66.33,
+   "until": 67.4,
+   "text": "Already up there",
+   "y": 900,
+   "x": 0
+  }
+ ],
+ "outro": {
+  "at": 96.23,
+  "handle": "@degxifi",
+  "tagline": "Would you build together?"
+ }
+}

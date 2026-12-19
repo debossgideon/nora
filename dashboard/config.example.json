@@ -1,0 +1,22 @@
+{
+  "port": 4545,
+  "watch": [
+    {
+      "root": "C:/path/to/project/edit/reels",
+      "group": "Young Money EP1"
+    }
+  ],
+  "watchMaxAgeHours": 24,
+  "disks": [
+    "C:/"
+  ],
+  "cpuIdleWatts": 12,
+  "cpuMaxWatts": 160,
+  "baseWatts": 25,
+  "lhmPort": 8085,
+  "tariffPerKWh": 225,
+  "currency": "NGN",
+  "shortPort": 80,
+  "shortName": "jarvis",
+  "claudeActiveMinutes": 15
+}

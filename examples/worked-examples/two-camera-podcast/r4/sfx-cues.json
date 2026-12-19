@@ -1,0 +1,182 @@
+[
+ {
+  "t": 0.07,
+  "kind": "sweep",
+  "gain": -3
+ },
+ {
+  "t": 0.25,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 0.47,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 9.28,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 20.18,
+  "kind": "whoosh",
+  "gain": -2
+ },
+ {
+  "t": 28.02,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 28.37,
+  "kind": "shimmer",
+  "gain": -3
+ },
+ {
+  "t": 34.28,
+  "kind": "whoosh",
+  "gain": -2
+ },
+ {
+  "t": 46.35,
+  "kind": "whoosh",
+  "gain": -2
+ },
+ {
+  "t": 51.8,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 65.07,
+  "kind": "whoosh",
+  "gain": -2
+ },
+ {
+  "t": 69.07,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 77.7,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 78.05,
+  "kind": "shimmer",
+  "gain": -3
+ },
+ {
+  "t": 83.7,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 88.9,
+  "kind": "tick",
+  "gain": 0
+ },
+ {
+  "t": 89.15,
+  "kind": "tick",
+  "gain": -4
+ },
+ {
+  "t": 90.05,
+  "kind": "tick",
+  "gain": 0
+ },
+ {
+  "t": 92.93,
+  "kind": "tick",
+  "gain": 0
+ },
+ {
+  "t": 96.29,
+  "kind": "tick",
+  "gain": 0
+ },
+ {
+  "t": 107.85,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 112.39,
+  "kind": "whoosh",
+  "gain": -2
+ },
+ {
+  "t": 127.05,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 130.37,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 132,
+  "kind": "popup",
+  "gain": -3
+ },
+ {
+  "t": 132.5,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 132.62,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 132.74,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 132.86,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 132.98,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 133.1,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 133.22,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 133.34,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 133.76000000000002,
+  "kind": "pop",
+  "gain": 0
+ },
+ {
+  "t": 138.6,
+  "kind": "sweep",
+  "gain": -5
+ },
+ {
+  "t": 138.85,
+  "kind": "chime",
+  "gain": -4
+ }
+]

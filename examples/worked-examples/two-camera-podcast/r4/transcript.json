@@ -1,0 +1,2774 @@
+[
+  {
+    "id": "w0",
+    "text": "Are",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "id": "w1",
+    "text": "you",
+    "start": 0.24,
+    "end": 0.39999998
+  },
+  {
+    "id": "w2",
+    "text": "implying",
+    "start": 0.39999998,
+    "end": 0.96
+  },
+  {
+    "id": "w3",
+    "text": "that",
+    "start": 0.96,
+    "end": 1.52
+  },
+  {
+    "id": "w4",
+    "text": "women",
+    "start": 1.52,
+    "end": 2.3999999
+  },
+  {
+    "id": "w5",
+    "text": "does",
+    "start": 2.3999999,
+    "end": 2.6399999
+  },
+  {
+    "id": "w6",
+    "text": "not",
+    "start": 2.6399999,
+    "end": 2.96
+  },
+  {
+    "id": "w7",
+    "text": "have",
+    "start": 2.96,
+    "end": 3.28
+  },
+  {
+    "id": "w8",
+    "text": "the",
+    "start": 3.28,
+    "end": 3.6799998
+  },
+  {
+    "id": "w9",
+    "text": "capacity",
+    "start": 3.6799998,
+    "end": 4.24
+  },
+  {
+    "id": "w10",
+    "text": "to",
+    "start": 4.24,
+    "end": 4.48
+  },
+  {
+    "id": "w11",
+    "text": "suggest?",
+    "start": 4.48,
+    "end": 5.2799997
+  },
+  {
+    "id": "w12",
+    "text": "You",
+    "start": 5.2799997,
+    "end": 5.3599997
+  },
+  {
+    "id": "w13",
+    "text": "know,",
+    "start": 5.3599997,
+    "end": 5.68
+  },
+  {
+    "id": "w14",
+    "text": "does",
+    "start": 5.68,
+    "end": 6.08
+  },
+  {
+    "id": "w15",
+    "text": "not",
+    "start": 6.08,
+    "end": 6.24
+  },
+  {
+    "id": "w16",
+    "text": "have",
+    "start": 6.24,
+    "end": 6.56
+  },
+  {
+    "id": "w17",
+    "text": "the...",
+    "start": 6.56,
+    "end": 7.12
+  },
+  {
+    "id": "w18",
+    "text": "They",
+    "start": 7.12,
+    "end": 7.3599997
+  },
+  {
+    "id": "w19",
+    "text": "don't",
+    "start": 7.3599997,
+    "end": 7.68
+  },
+  {
+    "id": "w20",
+    "text": "have",
+    "start": 7.68,
+    "end": 7.9199996
+  },
+  {
+    "id": "w21",
+    "text": "the",
+    "start": 7.9199996,
+    "end": 8.16
+  },
+  {
+    "id": "w22",
+    "text": "what",
+    "start": 8.16,
+    "end": 8.4
+  },
+  {
+    "id": "w23",
+    "text": "what",
+    "start": 8.4,
+    "end": 8.639999
+  },
+  {
+    "id": "w24",
+    "text": "we",
+    "start": 8.639999,
+    "end": 8.8
+  },
+  {
+    "id": "w25",
+    "text": "call",
+    "start": 8.8,
+    "end": 9.28
+  },
+  {
+    "id": "w26",
+    "text": "the",
+    "start": 9.28,
+    "end": 9.84
+  },
+  {
+    "id": "w27",
+    "text": "privilege",
+    "start": 9.84,
+    "end": 10.719999
+  },
+  {
+    "id": "w28",
+    "text": "to",
+    "start": 10.719999,
+    "end": 11.44
+  },
+  {
+    "id": "w29",
+    "text": "make",
+    "start": 11.5199995,
+    "end": 11.84
+  },
+  {
+    "id": "w30",
+    "text": "suggestions",
+    "start": 11.84,
+    "end": 12.48
+  },
+  {
+    "id": "w31",
+    "text": "to,",
+    "start": 12.48,
+    "end": 12.96
+  },
+  {
+    "id": "w32",
+    "text": "you",
+    "start": 12.96,
+    "end": 13.04
+  },
+  {
+    "id": "w33",
+    "text": "know,",
+    "start": 13.04,
+    "end": 13.28
+  },
+  {
+    "id": "w34",
+    "text": "support",
+    "start": 13.28,
+    "end": 13.679999
+  },
+  {
+    "id": "w35",
+    "text": "the",
+    "start": 13.679999,
+    "end": 14
+  },
+  {
+    "id": "w36",
+    "text": "home",
+    "start": 14,
+    "end": 14.32
+  },
+  {
+    "id": "w37",
+    "text": "and,",
+    "start": 14.32,
+    "end": 14.799999
+  },
+  {
+    "id": "w38",
+    "text": "you",
+    "start": 14.975,
+    "end": 15.135
+  },
+  {
+    "id": "w39",
+    "text": "know,",
+    "start": 15.135,
+    "end": 15.375
+  },
+  {
+    "id": "w40",
+    "text": "the",
+    "start": 15.375,
+    "end": 15.535001
+  },
+  {
+    "id": "w41",
+    "text": "activities",
+    "start": 15.535001,
+    "end": 16.095001
+  },
+  {
+    "id": "w42",
+    "text": "of",
+    "start": 16.095001,
+    "end": 16.255001
+  },
+  {
+    "id": "w43",
+    "text": "the",
+    "start": 16.255001,
+    "end": 16.335001
+  },
+  {
+    "id": "w44",
+    "text": "home",
+    "start": 16.335001,
+    "end": 16.495
+  },
+  {
+    "id": "w45",
+    "text": "saying",
+    "start": 16.495,
+    "end": 16.815
+  },
+  {
+    "id": "w46",
+    "text": "that,",
+    "start": 16.815,
+    "end": 17.215
+  },
+  {
+    "id": "w47",
+    "text": "okay.",
+    "start": 17.215,
+    "end": 17.695
+  },
+  {
+    "id": "w48",
+    "text": "The",
+    "start": 17.695,
+    "end": 17.855
+  },
+  {
+    "id": "w49",
+    "text": "man",
+    "start": 17.855,
+    "end": 18.015
+  },
+  {
+    "id": "w50",
+    "text": "is",
+    "start": 18.015,
+    "end": 18.255001
+  },
+  {
+    "id": "w51",
+    "text": "to",
+    "start": 18.255001,
+    "end": 18.415
+  },
+  {
+    "id": "w52",
+    "text": "lead.",
+    "start": 18.415,
+    "end": 18.975
+  },
+  {
+    "id": "w53",
+    "text": "The",
+    "start": 18.975,
+    "end": 19.055
+  },
+  {
+    "id": "w54",
+    "text": "man",
+    "start": 19.055,
+    "end": 19.215
+  },
+  {
+    "id": "w55",
+    "text": "is",
+    "start": 19.215,
+    "end": 19.455
+  },
+  {
+    "id": "w56",
+    "text": "to",
+    "start": 19.455,
+    "end": 19.535
+  },
+  {
+    "id": "w57",
+    "text": "control.",
+    "start": 19.535,
+    "end": 19.935001
+  },
+  {
+    "id": "w58",
+    "text": "So",
+    "start": 19.935001,
+    "end": 20.175
+  },
+  {
+    "id": "w59",
+    "text": "where",
+    "start": 20.175,
+    "end": 20.495
+  },
+  {
+    "id": "w60",
+    "text": "is",
+    "start": 20.495,
+    "end": 20.735
+  },
+  {
+    "id": "w61",
+    "text": "the",
+    "start": 20.735,
+    "end": 20.975
+  },
+  {
+    "id": "w62",
+    "text": "part",
+    "start": 20.975,
+    "end": 21.695
+  },
+  {
+    "id": "w63",
+    "text": "of",
+    "start": 21.695,
+    "end": 21.935001
+  },
+  {
+    "id": "w64",
+    "text": "the",
+    "start": 21.935001,
+    "end": 22.095001
+  },
+  {
+    "id": "w65",
+    "text": "woman?",
+    "start": 22.095001,
+    "end": 22.815
+  },
+  {
+    "id": "w66",
+    "text": "Okay.",
+    "start": 22.815,
+    "end": 23.375
+  },
+  {
+    "id": "w67",
+    "text": "In",
+    "start": 23.375,
+    "end": 23.615002
+  },
+  {
+    "id": "w68",
+    "text": "leadership,",
+    "start": 23.615002,
+    "end": 24.335
+  },
+  {
+    "id": "w69",
+    "text": "I",
+    "start": 24.335,
+    "end": 24.494999
+  },
+  {
+    "id": "w70",
+    "text": "don't",
+    "start": 24.494999,
+    "end": 24.655
+  },
+  {
+    "id": "w71",
+    "text": "believe",
+    "start": 24.655,
+    "end": 24.975
+  },
+  {
+    "id": "w72",
+    "text": "that",
+    "start": 24.975,
+    "end": 25.215
+  },
+  {
+    "id": "w73",
+    "text": "there",
+    "start": 25.215,
+    "end": 25.455
+  },
+  {
+    "id": "w74",
+    "text": "is",
+    "start": 25.455,
+    "end": 25.695
+  },
+  {
+    "id": "w75",
+    "text": "one",
+    "start": 25.695,
+    "end": 26.095001
+  },
+  {
+    "id": "w76",
+    "text": "person",
+    "start": 26.095001,
+    "end": 26.575
+  },
+  {
+    "id": "w77",
+    "text": "that",
+    "start": 26.575,
+    "end": 26.895
+  },
+  {
+    "id": "w78",
+    "text": "leads.",
+    "start": 26.895,
+    "end": 27.375
+  },
+  {
+    "id": "w79",
+    "text": "I",
+    "start": 27.375,
+    "end": 27.535
+  },
+  {
+    "id": "w80",
+    "text": "believe",
+    "start": 27.535,
+    "end": 27.775002
+  },
+  {
+    "id": "w81",
+    "text": "that",
+    "start": 27.775002,
+    "end": 28.015
+  },
+  {
+    "id": "w82",
+    "text": "leadership",
+    "start": 28.015,
+    "end": 28.575
+  },
+  {
+    "id": "w83",
+    "text": "is",
+    "start": 28.575,
+    "end": 28.735
+  },
+  {
+    "id": "w84",
+    "text": "a",
+    "start": 28.735,
+    "end": 28.895
+  },
+  {
+    "id": "w85",
+    "text": "collective",
+    "start": 28.895,
+    "end": 29.455
+  },
+  {
+    "id": "w86",
+    "text": "effort.",
+    "start": 29.455,
+    "end": 30.015
+  },
+  {
+    "id": "w87",
+    "text": "Beautiful.",
+    "start": 30.015,
+    "end": 30.415
+  },
+  {
+    "id": "w88",
+    "text": "Now",
+    "start": 30.76,
+    "end": 31.32
+  },
+  {
+    "id": "w89",
+    "text": "in",
+    "start": 31.32,
+    "end": 31.56
+  },
+  {
+    "id": "w90",
+    "text": "leadership,",
+    "start": 31.56,
+    "end": 32.12
+  },
+  {
+    "id": "w91",
+    "text": "there",
+    "start": 32.12,
+    "end": 32.28
+  },
+  {
+    "id": "w92",
+    "text": "is",
+    "start": 32.28,
+    "end": 32.44
+  },
+  {
+    "id": "w93",
+    "text": "only...",
+    "start": 32.44,
+    "end": 33
+  },
+  {
+    "id": "w94",
+    "text": "There",
+    "start": 33,
+    "end": 33.16
+  },
+  {
+    "id": "w95",
+    "text": "is",
+    "start": 33.16,
+    "end": 33.32
+  },
+  {
+    "id": "w96",
+    "text": "a",
+    "start": 33.32,
+    "end": 33.4
+  },
+  {
+    "id": "w97",
+    "text": "head.",
+    "start": 33.4,
+    "end": 33.88
+  },
+  {
+    "id": "w98",
+    "text": "That",
+    "start": 33.88,
+    "end": 34.04
+  },
+  {
+    "id": "w99",
+    "text": "means",
+    "start": 34.04,
+    "end": 34.28
+  },
+  {
+    "id": "w100",
+    "text": "one",
+    "start": 34.28,
+    "end": 34.6
+  },
+  {
+    "id": "w101",
+    "text": "person",
+    "start": 34.6,
+    "end": 35
+  },
+  {
+    "id": "w102",
+    "text": "whose",
+    "start": 35,
+    "end": 35.4
+  },
+  {
+    "id": "w103",
+    "text": "final",
+    "start": 35.4,
+    "end": 35.96
+  },
+  {
+    "id": "w104",
+    "text": "word",
+    "start": 35.96,
+    "end": 36.28
+  },
+  {
+    "id": "w105",
+    "text": "is",
+    "start": 36.28,
+    "end": 36.6
+  },
+  {
+    "id": "w106",
+    "text": "the",
+    "start": 36.6,
+    "end": 36.84
+  },
+  {
+    "id": "w107",
+    "text": "last",
+    "start": 36.84,
+    "end": 37.08
+  },
+  {
+    "id": "w108",
+    "text": "authority,",
+    "start": 37.08,
+    "end": 37.8
+  },
+  {
+    "id": "w109",
+    "text": "whose",
+    "start": 37.8,
+    "end": 38.04
+  },
+  {
+    "id": "w110",
+    "text": "final,",
+    "start": 38.04,
+    "end": 38.6
+  },
+  {
+    "id": "w111",
+    "text": "you",
+    "start": 38.6,
+    "end": 38.760002
+  },
+  {
+    "id": "w112",
+    "text": "know,",
+    "start": 38.760002,
+    "end": 39
+  },
+  {
+    "id": "w113",
+    "text": "works,",
+    "start": 39,
+    "end": 39.48
+  },
+  {
+    "id": "w114",
+    "text": "who",
+    "start": 39.48,
+    "end": 39.72
+  },
+  {
+    "id": "w115",
+    "text": "makes",
+    "start": 39.72,
+    "end": 40.04
+  },
+  {
+    "id": "w116",
+    "text": "the",
+    "start": 40.04,
+    "end": 40.2
+  },
+  {
+    "id": "w117",
+    "text": "last",
+    "start": 40.2,
+    "end": 40.440002
+  },
+  {
+    "id": "w118",
+    "text": "check.",
+    "start": 40.440002,
+    "end": 40.92
+  },
+  {
+    "id": "w119",
+    "text": "Now",
+    "start": 40.92,
+    "end": 41.16
+  },
+  {
+    "id": "w120",
+    "text": "that",
+    "start": 41.16,
+    "end": 41.56
+  },
+  {
+    "id": "w121",
+    "text": "person",
+    "start": 41.56,
+    "end": 41.8
+  },
+  {
+    "id": "w122",
+    "text": "is",
+    "start": 41.8,
+    "end": 41.96
+  },
+  {
+    "id": "w123",
+    "text": "the",
+    "start": 41.96,
+    "end": 42.04
+  },
+  {
+    "id": "w124",
+    "text": "head,",
+    "start": 42.04,
+    "end": 42.52
+  },
+  {
+    "id": "w125",
+    "text": "but",
+    "start": 42.52,
+    "end": 42.68
+  },
+  {
+    "id": "w126",
+    "text": "the",
+    "start": 42.68,
+    "end": 42.92
+  },
+  {
+    "id": "w127",
+    "text": "person",
+    "start": 42.92,
+    "end": 43.16
+  },
+  {
+    "id": "w128",
+    "text": "is",
+    "start": 43.16,
+    "end": 43.4
+  },
+  {
+    "id": "w129",
+    "text": "not",
+    "start": 43.4,
+    "end": 43.88
+  },
+  {
+    "id": "w130",
+    "text": "on",
+    "start": 43.88,
+    "end": 44.84
+  },
+  {
+    "id": "w131",
+    "text": "that",
+    "start": 44.435,
+    "end": 44.755
+  },
+  {
+    "id": "w132",
+    "text": "lead.",
+    "start": 44.755,
+    "end": 45.235
+  },
+  {
+    "id": "w133",
+    "text": "The",
+    "start": 45.235,
+    "end": 45.395
+  },
+  {
+    "id": "w134",
+    "text": "wife,",
+    "start": 45.395,
+    "end": 45.954998
+  },
+  {
+    "id": "w135",
+    "text": "the",
+    "start": 45.954998,
+    "end": 46.114998
+  },
+  {
+    "id": "w136",
+    "text": "woman",
+    "start": 46.114998,
+    "end": 46.434998
+  },
+  {
+    "id": "w137",
+    "text": "is",
+    "start": 46.434998,
+    "end": 46.595
+  },
+  {
+    "id": "w138",
+    "text": "also",
+    "start": 46.595,
+    "end": 46.835
+  },
+  {
+    "id": "w139",
+    "text": "a",
+    "start": 46.835,
+    "end": 46.995
+  },
+  {
+    "id": "w140",
+    "text": "leader.",
+    "start": 46.995,
+    "end": 47.395
+  },
+  {
+    "id": "w141",
+    "text": "The",
+    "start": 47.395,
+    "end": 47.475
+  },
+  {
+    "id": "w142",
+    "text": "woman",
+    "start": 47.475,
+    "end": 47.795
+  },
+  {
+    "id": "w143",
+    "text": "is",
+    "start": 47.795,
+    "end": 48.035
+  },
+  {
+    "id": "w144",
+    "text": "the",
+    "start": 48.035,
+    "end": 48.195
+  },
+  {
+    "id": "w145",
+    "text": "one",
+    "start": 48.195,
+    "end": 48.355
+  },
+  {
+    "id": "w146",
+    "text": "who",
+    "start": 48.355,
+    "end": 48.675
+  },
+  {
+    "id": "w147",
+    "text": "actually",
+    "start": 48.675,
+    "end": 49.155
+  },
+  {
+    "id": "w148",
+    "text": "own",
+    "start": 49.155,
+    "end": 49.475
+  },
+  {
+    "id": "w149",
+    "text": "the",
+    "start": 49.475,
+    "end": 49.635
+  },
+  {
+    "id": "w150",
+    "text": "home,",
+    "start": 49.635,
+    "end": 50.035
+  },
+  {
+    "id": "w151",
+    "text": "who",
+    "start": 50.035,
+    "end": 50.195
+  },
+  {
+    "id": "w152",
+    "text": "in",
+    "start": 50.195,
+    "end": 50.434998
+  },
+  {
+    "id": "w153",
+    "text": "the",
+    "start": 50.434998,
+    "end": 50.515
+  },
+  {
+    "id": "w154",
+    "text": "mass",
+    "start": 50.515,
+    "end": 50.835
+  },
+  {
+    "id": "w155",
+    "text": "absence",
+    "start": 50.835,
+    "end": 51.475
+  },
+  {
+    "id": "w156",
+    "text": "is",
+    "start": 51.475,
+    "end": 51.635
+  },
+  {
+    "id": "w157",
+    "text": "gonna",
+    "start": 51.635,
+    "end": 51.795
+  },
+  {
+    "id": "w158",
+    "text": "put",
+    "start": 51.795,
+    "end": 52.035
+  },
+  {
+    "id": "w159",
+    "text": "the",
+    "start": 52.035,
+    "end": 52.114998
+  },
+  {
+    "id": "w160",
+    "text": "home",
+    "start": 52.114998,
+    "end": 52.274998
+  },
+  {
+    "id": "w161",
+    "text": "together,",
+    "start": 52.274998,
+    "end": 52.835
+  },
+  {
+    "id": "w162",
+    "text": "is",
+    "start": 52.835,
+    "end": 52.915
+  },
+  {
+    "id": "w163",
+    "text": "gonna",
+    "start": 52.915,
+    "end": 53.075
+  },
+  {
+    "id": "w164",
+    "text": "lead",
+    "start": 53.075,
+    "end": 53.315
+  },
+  {
+    "id": "w165",
+    "text": "the",
+    "start": 53.315,
+    "end": 53.395
+  },
+  {
+    "id": "w166",
+    "text": "children.",
+    "start": 53.395,
+    "end": 53.635
+  },
+  {
+    "id": "w167",
+    "text": "That",
+    "start": 53.635,
+    "end": 53.715
+  },
+  {
+    "id": "w168",
+    "text": "is",
+    "start": 53.715,
+    "end": 53.875
+  },
+  {
+    "id": "w169",
+    "text": "why",
+    "start": 53.875,
+    "end": 53.954998
+  },
+  {
+    "id": "w170",
+    "text": "you",
+    "start": 53.954998,
+    "end": 54.035
+  },
+  {
+    "id": "w171",
+    "text": "see",
+    "start": 54.035,
+    "end": 54.195
+  },
+  {
+    "id": "w172",
+    "text": "that",
+    "start": 54.195,
+    "end": 54.355
+  },
+  {
+    "id": "w173",
+    "text": "most",
+    "start": 54.355,
+    "end": 54.675
+  },
+  {
+    "id": "w174",
+    "text": "kids",
+    "start": 54.675,
+    "end": 55.235
+  },
+  {
+    "id": "w175",
+    "text": "are",
+    "start": 55.235,
+    "end": 55.555
+  },
+  {
+    "id": "w176",
+    "text": "being",
+    "start": 55.555,
+    "end": 55.875
+  },
+  {
+    "id": "w177",
+    "text": "led",
+    "start": 55.875,
+    "end": 56.195
+  },
+  {
+    "id": "w178",
+    "text": "by",
+    "start": 56.195,
+    "end": 56.515
+  },
+  {
+    "id": "w179",
+    "text": "their",
+    "start": 56.515,
+    "end": 56.835
+  },
+  {
+    "id": "w180",
+    "text": "mom",
+    "start": 56.835,
+    "end": 57.235
+  },
+  {
+    "id": "w181",
+    "text": "because",
+    "start": 57.235,
+    "end": 57.555
+  },
+  {
+    "id": "w182",
+    "text": "their",
+    "start": 57.555,
+    "end": 57.795
+  },
+  {
+    "id": "w183",
+    "text": "mom",
+    "start": 57.795,
+    "end": 57.954998
+  },
+  {
+    "id": "w184",
+    "text": "is",
+    "start": 57.954998,
+    "end": 58.114998
+  },
+  {
+    "id": "w185",
+    "text": "always",
+    "start": 58.114998,
+    "end": 58.434998
+  },
+  {
+    "id": "w186",
+    "text": "with",
+    "start": 58.434998,
+    "end": 58.595
+  },
+  {
+    "id": "w187",
+    "text": "them.",
+    "start": 58.595,
+    "end": 58.754997
+  },
+  {
+    "id": "w188",
+    "text": "They",
+    "start": 58.910004,
+    "end": 59.230003
+  },
+  {
+    "id": "w189",
+    "text": "hardly...",
+    "start": 59.230003,
+    "end": 59.870003
+  },
+  {
+    "id": "w190",
+    "text": "Their",
+    "start": 59.870003,
+    "end": 60.030003
+  },
+  {
+    "id": "w191",
+    "text": "father",
+    "start": 60.030003,
+    "end": 60.27
+  },
+  {
+    "id": "w192",
+    "text": "is",
+    "start": 60.27,
+    "end": 60.43
+  },
+  {
+    "id": "w193",
+    "text": "out",
+    "start": 60.43,
+    "end": 60.670002
+  },
+  {
+    "id": "w194",
+    "text": "there",
+    "start": 60.670002,
+    "end": 60.83
+  },
+  {
+    "id": "w195",
+    "text": "working,",
+    "start": 60.83,
+    "end": 61.47
+  },
+  {
+    "id": "w196",
+    "text": "so",
+    "start": 61.47,
+    "end": 61.63
+  },
+  {
+    "id": "w197",
+    "text": "it's",
+    "start": 61.63,
+    "end": 61.870003
+  },
+  {
+    "id": "w198",
+    "text": "a",
+    "start": 61.870003,
+    "end": 61.95
+  },
+  {
+    "id": "w199",
+    "text": "collective",
+    "start": 61.95,
+    "end": 62.43
+  },
+  {
+    "id": "w200",
+    "text": "effort.",
+    "start": 62.43,
+    "end": 63.07
+  },
+  {
+    "id": "w201",
+    "text": "The",
+    "start": 63.15,
+    "end": 63.230003
+  },
+  {
+    "id": "w202",
+    "text": "woman",
+    "start": 63.230003,
+    "end": 63.550003
+  },
+  {
+    "id": "w203",
+    "text": "should",
+    "start": 63.550003,
+    "end": 63.79
+  },
+  {
+    "id": "w204",
+    "text": "understand",
+    "start": 63.79,
+    "end": 64.270004
+  },
+  {
+    "id": "w205",
+    "text": "her",
+    "start": 64.270004,
+    "end": 64.51
+  },
+  {
+    "id": "w206",
+    "text": "place.",
+    "start": 64.51,
+    "end": 65.07
+  },
+  {
+    "id": "w207",
+    "text": "The",
+    "start": 65.07,
+    "end": 65.23
+  },
+  {
+    "id": "w208",
+    "text": "man",
+    "start": 65.23,
+    "end": 65.47
+  },
+  {
+    "id": "w209",
+    "text": "is",
+    "start": 65.47,
+    "end": 65.71
+  },
+  {
+    "id": "w210",
+    "text": "not",
+    "start": 65.71,
+    "end": 65.950005
+  },
+  {
+    "id": "w211",
+    "text": "coming",
+    "start": 65.950005,
+    "end": 66.11
+  },
+  {
+    "id": "w212",
+    "text": "to",
+    "start": 66.11,
+    "end": 66.35
+  },
+  {
+    "id": "w213",
+    "text": "take",
+    "start": 66.35,
+    "end": 66.51
+  },
+  {
+    "id": "w214",
+    "text": "her",
+    "start": 66.51,
+    "end": 66.75
+  },
+  {
+    "id": "w215",
+    "text": "place,",
+    "start": 66.75,
+    "end": 67.15
+  },
+  {
+    "id": "w216",
+    "text": "neither",
+    "start": 67.15,
+    "end": 67.39
+  },
+  {
+    "id": "w217",
+    "text": "is",
+    "start": 67.39,
+    "end": 67.630005
+  },
+  {
+    "id": "w218",
+    "text": "she",
+    "start": 67.630005,
+    "end": 67.71
+  },
+  {
+    "id": "w219",
+    "text": "coming",
+    "start": 67.71,
+    "end": 67.950005
+  },
+  {
+    "id": "w220",
+    "text": "to",
+    "start": 67.950005,
+    "end": 68.11
+  },
+  {
+    "id": "w221",
+    "text": "take",
+    "start": 68.11,
+    "end": 68.270004
+  },
+  {
+    "id": "w222",
+    "text": "the",
+    "start": 68.270004,
+    "end": 68.43
+  },
+  {
+    "id": "w223",
+    "text": "man's",
+    "start": 68.43,
+    "end": 68.67
+  },
+  {
+    "id": "w224",
+    "text": "place.",
+    "start": 68.67,
+    "end": 69.07
+  },
+  {
+    "id": "w225",
+    "text": "They",
+    "start": 69.07,
+    "end": 69.15
+  },
+  {
+    "id": "w226",
+    "text": "are",
+    "start": 69.15,
+    "end": 69.31
+  },
+  {
+    "id": "w227",
+    "text": "to",
+    "start": 69.31,
+    "end": 69.47
+  },
+  {
+    "id": "w228",
+    "text": "partner",
+    "start": 69.47,
+    "end": 69.87
+  },
+  {
+    "id": "w229",
+    "text": "together",
+    "start": 69.87,
+    "end": 70.19
+  },
+  {
+    "id": "w230",
+    "text": "to",
+    "start": 70.19,
+    "end": 70.43
+  },
+  {
+    "id": "w231",
+    "text": "be",
+    "start": 70.43,
+    "end": 70.590004
+  },
+  {
+    "id": "w232",
+    "text": "able",
+    "start": 70.590004,
+    "end": 70.75
+  },
+  {
+    "id": "w233",
+    "text": "to",
+    "start": 70.75,
+    "end": 70.91
+  },
+  {
+    "id": "w234",
+    "text": "build.",
+    "start": 70.91,
+    "end": 71.47
+  },
+  {
+    "id": "w235",
+    "text": "However,",
+    "start": 71.47,
+    "end": 72.11
+  },
+  {
+    "id": "w236",
+    "text": "my",
+    "start": 72.19,
+    "end": 72.590004
+  },
+  {
+    "id": "w237",
+    "text": "emphasis",
+    "start": 72.590004,
+    "end": 72.990005
+  },
+  {
+    "id": "w238",
+    "text": "is",
+    "start": 72.990005,
+    "end": 73.31
+  },
+  {
+    "id": "w239",
+    "text": "that",
+    "start": 73.31,
+    "end": 73.950005
+  },
+  {
+    "id": "w240",
+    "text": "the",
+    "start": 73.625,
+    "end": 73.865
+  },
+  {
+    "id": "w241",
+    "text": "woman",
+    "start": 73.865,
+    "end": 74.185
+  },
+  {
+    "id": "w242",
+    "text": "should",
+    "start": 74.185,
+    "end": 74.424995
+  },
+  {
+    "id": "w243",
+    "text": "know",
+    "start": 74.424995,
+    "end": 74.665
+  },
+  {
+    "id": "w244",
+    "text": "that",
+    "start": 74.665,
+    "end": 74.905
+  },
+  {
+    "id": "w245",
+    "text": "there",
+    "start": 74.905,
+    "end": 75.225
+  },
+  {
+    "id": "w246",
+    "text": "is",
+    "start": 75.225,
+    "end": 75.465
+  },
+  {
+    "id": "w247",
+    "text": "a",
+    "start": 75.465,
+    "end": 75.705
+  },
+  {
+    "id": "w248",
+    "text": "head",
+    "start": 75.705,
+    "end": 76.104996
+  },
+  {
+    "id": "w249",
+    "text": "in",
+    "start": 76.104996,
+    "end": 76.424995
+  },
+  {
+    "id": "w250",
+    "text": "this",
+    "start": 76.424995,
+    "end": 76.825
+  },
+  {
+    "id": "w251",
+    "text": "union.",
+    "start": 76.825,
+    "end": 77.545
+  },
+  {
+    "id": "w252",
+    "text": "The",
+    "start": 77.545,
+    "end": 77.705
+  },
+  {
+    "id": "w253",
+    "text": "man",
+    "start": 77.705,
+    "end": 78.104996
+  },
+  {
+    "id": "w254",
+    "text": "is",
+    "start": 78.104996,
+    "end": 78.345
+  },
+  {
+    "id": "w255",
+    "text": "my",
+    "start": 78.345,
+    "end": 78.665
+  },
+  {
+    "id": "w256",
+    "text": "head.",
+    "start": 78.665,
+    "end": 79.225
+  },
+  {
+    "id": "w257",
+    "text": "And",
+    "start": 79.305,
+    "end": 79.465
+  },
+  {
+    "id": "w258",
+    "text": "it",
+    "start": 79.465,
+    "end": 79.625
+  },
+  {
+    "id": "w259",
+    "text": "simply",
+    "start": 79.625,
+    "end": 79.945
+  },
+  {
+    "id": "w260",
+    "text": "means",
+    "start": 79.945,
+    "end": 80.185
+  },
+  {
+    "id": "w261",
+    "text": "that",
+    "start": 80.185,
+    "end": 80.345
+  },
+  {
+    "id": "w262",
+    "text": "if",
+    "start": 80.345,
+    "end": 80.585
+  },
+  {
+    "id": "w263",
+    "text": "you",
+    "start": 80.585,
+    "end": 80.744995
+  },
+  {
+    "id": "w264",
+    "text": "run",
+    "start": 80.744995,
+    "end": 80.905
+  },
+  {
+    "id": "w265",
+    "text": "an",
+    "start": 80.905,
+    "end": 81.064995
+  },
+  {
+    "id": "w266",
+    "text": "organization",
+    "start": 81.064995,
+    "end": 81.784996
+  },
+  {
+    "id": "w267",
+    "text": "and",
+    "start": 81.784996,
+    "end": 82.104996
+  },
+  {
+    "id": "w268",
+    "text": "you",
+    "start": 82.104996,
+    "end": 82.345
+  },
+  {
+    "id": "w269",
+    "text": "have",
+    "start": 82.345,
+    "end": 82.665
+  },
+  {
+    "id": "w270",
+    "text": "a",
+    "start": 82.665,
+    "end": 82.905
+  },
+  {
+    "id": "w271",
+    "text": "head,",
+    "start": 82.905,
+    "end": 83.384995
+  },
+  {
+    "id": "w272",
+    "text": "maybe",
+    "start": 83.384995,
+    "end": 83.705
+  },
+  {
+    "id": "w273",
+    "text": "a",
+    "start": 83.705,
+    "end": 83.865
+  },
+  {
+    "id": "w274",
+    "text": "CEO,",
+    "start": 83.865,
+    "end": 84.265
+  },
+  {
+    "id": "w275",
+    "text": "a",
+    "start": 84.265,
+    "end": 84.345
+  },
+  {
+    "id": "w276",
+    "text": "HR,",
+    "start": 84.345,
+    "end": 84.985
+  },
+  {
+    "id": "w277",
+    "text": "a",
+    "start": 85.064995,
+    "end": 85.225
+  },
+  {
+    "id": "w278",
+    "text": "lower",
+    "start": 85.225,
+    "end": 85.545
+  },
+  {
+    "id": "w279",
+    "text": "person",
+    "start": 85.545,
+    "end": 85.865
+  },
+  {
+    "id": "w280",
+    "text": "in",
+    "start": 85.865,
+    "end": 86.104996
+  },
+  {
+    "id": "w281",
+    "text": "a",
+    "start": 86.104996,
+    "end": 86.185
+  },
+  {
+    "id": "w282",
+    "text": "lower",
+    "start": 86.185,
+    "end": 86.424995
+  },
+  {
+    "id": "w283",
+    "text": "rank",
+    "start": 86.424995,
+    "end": 86.985
+  },
+  {
+    "id": "w284",
+    "text": "might...",
+    "start": 86.985,
+    "end": 87.545
+  },
+  {
+    "id": "w285",
+    "text": "If",
+    "start": 87.545,
+    "end": 87.705
+  },
+  {
+    "id": "w286",
+    "text": "the",
+    "start": 87.705,
+    "end": 87.865
+  },
+  {
+    "id": "w287",
+    "text": "person...",
+    "start": 87.865,
+    "end": 88.104996
+  },
+  {
+    "id": "w288",
+    "text": "Let's",
+    "start": 88.37,
+    "end": 88.69
+  },
+  {
+    "id": "w289",
+    "text": "say",
+    "start": 88.69,
+    "end": 88.770004
+  },
+  {
+    "id": "w290",
+    "text": "you",
+    "start": 88.770004,
+    "end": 88.93
+  },
+  {
+    "id": "w291",
+    "text": "have",
+    "start": 88.93,
+    "end": 89.01
+  },
+  {
+    "id": "w292",
+    "text": "a",
+    "start": 89.01,
+    "end": 89.17
+  },
+  {
+    "id": "w293",
+    "text": "departmental",
+    "start": 89.17,
+    "end": 89.57
+  },
+  {
+    "id": "w294",
+    "text": "head.",
+    "start": 89.57,
+    "end": 89.97
+  },
+  {
+    "id": "w295",
+    "text": "If",
+    "start": 89.97,
+    "end": 90.05
+  },
+  {
+    "id": "w296",
+    "text": "a",
+    "start": 90.05,
+    "end": 90.21
+  },
+  {
+    "id": "w297",
+    "text": "departmental",
+    "start": 90.21,
+    "end": 90.770004
+  },
+  {
+    "id": "w298",
+    "text": "head",
+    "start": 90.770004,
+    "end": 91.01
+  },
+  {
+    "id": "w299",
+    "text": "give",
+    "start": 91.01,
+    "end": 91.25
+  },
+  {
+    "id": "w300",
+    "text": "an",
+    "start": 91.25,
+    "end": 91.49
+  },
+  {
+    "id": "w301",
+    "text": "order,",
+    "start": 91.49,
+    "end": 91.97
+  },
+  {
+    "id": "w302",
+    "text": "a",
+    "start": 91.97,
+    "end": 92.13
+  },
+  {
+    "id": "w303",
+    "text": "managing",
+    "start": 92.13,
+    "end": 92.45
+  },
+  {
+    "id": "w304",
+    "text": "a...",
+    "start": 92.45,
+    "end": 92.85
+  },
+  {
+    "id": "w305",
+    "text": "The",
+    "start": 92.85,
+    "end": 92.93
+  },
+  {
+    "id": "w306",
+    "text": "managing",
+    "start": 92.93,
+    "end": 93.25
+  },
+  {
+    "id": "w307",
+    "text": "director",
+    "start": 93.25,
+    "end": 93.65
+  },
+  {
+    "id": "w308",
+    "text": "can",
+    "start": 93.65,
+    "end": 93.97
+  },
+  {
+    "id": "w309",
+    "text": "what?",
+    "start": 93.97,
+    "end": 94.29
+  },
+  {
+    "id": "w310",
+    "text": "Cancel",
+    "start": 94.29,
+    "end": 94.53
+  },
+  {
+    "id": "w311",
+    "text": "the",
+    "start": 94.53,
+    "end": 94.770004
+  },
+  {
+    "id": "w312",
+    "text": "order.",
+    "start": 94.770004,
+    "end": 95.01
+  },
+  {
+    "id": "w313",
+    "text": "Three",
+    "start": 95.01,
+    "end": 95.090004
+  },
+  {
+    "id": "w314",
+    "text": "or",
+    "start": 95.090004,
+    "end": 95.25
+  },
+  {
+    "id": "w315",
+    "text": "four.",
+    "start": 95.25,
+    "end": 95.49
+  },
+  {
+    "id": "w316",
+    "text": "Correct.",
+    "start": 95.49,
+    "end": 95.97
+  },
+  {
+    "id": "w317",
+    "text": "And",
+    "start": 95.97,
+    "end": 96.13
+  },
+  {
+    "id": "w318",
+    "text": "the",
+    "start": 96.13,
+    "end": 96.29
+  },
+  {
+    "id": "w319",
+    "text": "CEO",
+    "start": 96.29,
+    "end": 96.53
+  },
+  {
+    "id": "w320",
+    "text": "can",
+    "start": 96.53,
+    "end": 96.770004
+  },
+  {
+    "id": "w321",
+    "text": "cancel",
+    "start": 96.770004,
+    "end": 97.01
+  },
+  {
+    "id": "w322",
+    "text": "the",
+    "start": 97.01,
+    "end": 97.090004
+  },
+  {
+    "id": "w323",
+    "text": "order",
+    "start": 97.090004,
+    "end": 97.33
+  },
+  {
+    "id": "w324",
+    "text": "to",
+    "start": 97.33,
+    "end": 97.49
+  },
+  {
+    "id": "w325",
+    "text": "the",
+    "start": 97.49,
+    "end": 97.57
+  },
+  {
+    "id": "w326",
+    "text": "manager.",
+    "start": 97.57,
+    "end": 97.89
+  },
+  {
+    "id": "w327",
+    "text": "So",
+    "start": 97.89,
+    "end": 98.05
+  },
+  {
+    "id": "w328",
+    "text": "it...",
+    "start": 98.05,
+    "end": 98.37
+  },
+  {
+    "id": "w329",
+    "text": "It",
+    "start": 98.37,
+    "end": 98.53
+  },
+  {
+    "id": "w330",
+    "text": "is...",
+    "start": 98.53,
+    "end": 98.85
+  },
+  {
+    "id": "w331",
+    "text": "It's",
+    "start": 98.85,
+    "end": 99.090004
+  },
+  {
+    "id": "w332",
+    "text": "hierarchy.",
+    "start": 99.090004,
+    "end": 99.73
+  },
+  {
+    "id": "w333",
+    "text": "Mhmm.",
+    "start": 99.73,
+    "end": 100.05
+  },
+  {
+    "id": "w334",
+    "text": "When",
+    "start": 100.05,
+    "end": 100.21
+  },
+  {
+    "id": "w335",
+    "text": "you",
+    "start": 100.21,
+    "end": 100.37
+  },
+  {
+    "id": "w336",
+    "text": "know",
+    "start": 100.37,
+    "end": 100.69
+  },
+  {
+    "id": "w337",
+    "text": "that",
+    "start": 100.69,
+    "end": 100.93
+  },
+  {
+    "id": "w338",
+    "text": "the",
+    "start": 101.105,
+    "end": 101.425
+  },
+  {
+    "id": "w339",
+    "text": "man",
+    "start": 101.425,
+    "end": 101.905
+  },
+  {
+    "id": "w340",
+    "text": "is",
+    "start": 101.905,
+    "end": 102.225
+  },
+  {
+    "id": "w341",
+    "text": "above",
+    "start": 102.225,
+    "end": 102.545
+  },
+  {
+    "id": "w342",
+    "text": "you",
+    "start": 102.545,
+    "end": 102.785
+  },
+  {
+    "id": "w343",
+    "text": "in",
+    "start": 102.785,
+    "end": 103.025
+  },
+  {
+    "id": "w344",
+    "text": "terms",
+    "start": 103.025,
+    "end": 103.265
+  },
+  {
+    "id": "w345",
+    "text": "of",
+    "start": 103.265,
+    "end": 103.505005
+  },
+  {
+    "id": "w346",
+    "text": "rank,",
+    "start": 103.505005,
+    "end": 103.905
+  },
+  {
+    "id": "w347",
+    "text": "in",
+    "start": 103.905,
+    "end": 103.985
+  },
+  {
+    "id": "w348",
+    "text": "terms",
+    "start": 103.985,
+    "end": 104.145004
+  },
+  {
+    "id": "w349",
+    "text": "of",
+    "start": 104.145004,
+    "end": 104.305
+  },
+  {
+    "id": "w350",
+    "text": "division,",
+    "start": 104.305,
+    "end": 104.865
+  },
+  {
+    "id": "w351",
+    "text": "that",
+    "start": 104.865,
+    "end": 105.025
+  },
+  {
+    "id": "w352",
+    "text": "is",
+    "start": 105.025,
+    "end": 105.105
+  },
+  {
+    "id": "w353",
+    "text": "your",
+    "start": 105.105,
+    "end": 105.345
+  },
+  {
+    "id": "w354",
+    "text": "head.",
+    "start": 105.345,
+    "end": 105.905
+  },
+  {
+    "id": "w355",
+    "text": "There",
+    "start": 105.905,
+    "end": 105.985
+  },
+  {
+    "id": "w356",
+    "text": "are",
+    "start": 105.985,
+    "end": 106.145004
+  },
+  {
+    "id": "w357",
+    "text": "some",
+    "start": 106.145004,
+    "end": 106.305
+  },
+  {
+    "id": "w358",
+    "text": "certain",
+    "start": 106.305,
+    "end": 106.545
+  },
+  {
+    "id": "w359",
+    "text": "things",
+    "start": 106.545,
+    "end": 106.785
+  },
+  {
+    "id": "w360",
+    "text": "you",
+    "start": 106.785,
+    "end": 106.945
+  },
+  {
+    "id": "w361",
+    "text": "wanna",
+    "start": 106.945,
+    "end": 107.105
+  },
+  {
+    "id": "w362",
+    "text": "do.",
+    "start": 107.105,
+    "end": 107.665
+  },
+  {
+    "id": "w363",
+    "text": "You",
+    "start": 107.665,
+    "end": 107.825005
+  },
+  {
+    "id": "w364",
+    "text": "must",
+    "start": 107.825005,
+    "end": 108.225
+  },
+  {
+    "id": "w365",
+    "text": "consult",
+    "start": 108.225,
+    "end": 108.625
+  },
+  {
+    "id": "w366",
+    "text": "the",
+    "start": 108.625,
+    "end": 108.865
+  },
+  {
+    "id": "w367",
+    "text": "man.",
+    "start": 108.865,
+    "end": 109.265
+  },
+  {
+    "id": "w368",
+    "text": "Of",
+    "start": 109.265,
+    "end": 109.425
+  },
+  {
+    "id": "w369",
+    "text": "course.",
+    "start": 109.425,
+    "end": 109.745
+  },
+  {
+    "id": "w370",
+    "text": "So...",
+    "start": 109.745,
+    "end": 110.145004
+  },
+  {
+    "id": "w371",
+    "text": "And",
+    "start": 110.145004,
+    "end": 110.305
+  },
+  {
+    "id": "w372",
+    "text": "the",
+    "start": 110.305,
+    "end": 110.465004
+  },
+  {
+    "id": "w373",
+    "text": "man...",
+    "start": 110.465004,
+    "end": 110.945
+  },
+  {
+    "id": "w374",
+    "text": "Make",
+    "start": 110.945,
+    "end": 111.265
+  },
+  {
+    "id": "w375",
+    "text": "sure",
+    "start": 111.265,
+    "end": 111.345
+  },
+  {
+    "id": "w376",
+    "text": "also",
+    "start": 111.345,
+    "end": 111.585
+  },
+  {
+    "id": "w377",
+    "text": "understand",
+    "start": 111.585,
+    "end": 111.985
+  },
+  {
+    "id": "w378",
+    "text": "that",
+    "start": 111.985,
+    "end": 112.385
+  },
+  {
+    "id": "w379",
+    "text": "leadership",
+    "start": 112.385,
+    "end": 113.105
+  },
+  {
+    "id": "w380",
+    "text": "is",
+    "start": 113.105,
+    "end": 113.345
+  },
+  {
+    "id": "w381",
+    "text": "not",
+    "start": 113.345,
+    "end": 113.665
+  },
+  {
+    "id": "w382",
+    "text": "by",
+    "start": 113.665,
+    "end": 113.985
+  },
+  {
+    "id": "w383",
+    "text": "imposing",
+    "start": 113.985,
+    "end": 114.385
+  },
+  {
+    "id": "w384",
+    "text": "authority,",
+    "start": 114.385,
+    "end": 115.025
+  },
+  {
+    "id": "w385",
+    "text": "trying",
+    "start": 115.025,
+    "end": 115.265
+  },
+  {
+    "id": "w386",
+    "text": "to",
+    "start": 115.265,
+    "end": 116.225
+  },
+  {
+    "id": "w387",
+    "text": "force",
+    "start": 115.61,
+    "end": 116.01
+  },
+  {
+    "id": "w388",
+    "text": "things,",
+    "start": 116.01,
+    "end": 116.409996
+  },
+  {
+    "id": "w389",
+    "text": "you",
+    "start": 116.409996,
+    "end": 116.49
+  },
+  {
+    "id": "w390",
+    "text": "know,",
+    "start": 116.49,
+    "end": 116.729996
+  },
+  {
+    "id": "w391",
+    "text": "trying",
+    "start": 116.729996,
+    "end": 116.97
+  },
+  {
+    "id": "w392",
+    "text": "to",
+    "start": 116.97,
+    "end": 117.13
+  },
+  {
+    "id": "w393",
+    "text": "say,",
+    "start": 117.13,
+    "end": 117.369995
+  },
+  {
+    "id": "w394",
+    "text": "I",
+    "start": 117.369995,
+    "end": 117.61
+  },
+  {
+    "id": "w395",
+    "text": "am",
+    "start": 117.61,
+    "end": 117.77
+  },
+  {
+    "id": "w396",
+    "text": "I",
+    "start": 117.77,
+    "end": 117.93
+  },
+  {
+    "id": "w397",
+    "text": "am",
+    "start": 117.93,
+    "end": 118.09
+  },
+  {
+    "id": "w398",
+    "text": "this.",
+    "start": 118.09,
+    "end": 118.409996
+  },
+  {
+    "id": "w399",
+    "text": "I",
+    "start": 118.409996,
+    "end": 118.57
+  },
+  {
+    "id": "w400",
+    "text": "am",
+    "start": 118.57,
+    "end": 118.65
+  },
+  {
+    "id": "w401",
+    "text": "that.",
+    "start": 118.65,
+    "end": 119.049995
+  },
+  {
+    "id": "w402",
+    "text": "Leadership",
+    "start": 119.049995,
+    "end": 119.61
+  },
+  {
+    "id": "w403",
+    "text": "is",
+    "start": 119.61,
+    "end": 119.93
+  },
+  {
+    "id": "w404",
+    "text": "about,",
+    "start": 119.93,
+    "end": 120.57
+  },
+  {
+    "id": "w405",
+    "text": "you",
+    "start": 120.57,
+    "end": 120.729996
+  },
+  {
+    "id": "w406",
+    "text": "know,",
+    "start": 120.729996,
+    "end": 121.13
+  },
+  {
+    "id": "w407",
+    "text": "a",
+    "start": 121.13,
+    "end": 121.29
+  },
+  {
+    "id": "w408",
+    "text": "better",
+    "start": 121.29,
+    "end": 121.85
+  },
+  {
+    "id": "w409",
+    "text": "leaders",
+    "start": 121.85,
+    "end": 122.409996
+  },
+  {
+    "id": "w410",
+    "text": "lead",
+    "start": 122.409996,
+    "end": 122.89
+  },
+  {
+    "id": "w411",
+    "text": "by,",
+    "start": 122.89,
+    "end": 123.53
+  },
+  {
+    "id": "w412",
+    "text": "you",
+    "start": 123.53,
+    "end": 123.69
+  },
+  {
+    "id": "w413",
+    "text": "know,",
+    "start": 123.69,
+    "end": 124.009995
+  },
+  {
+    "id": "w414",
+    "text": "trying",
+    "start": 124.009995,
+    "end": 124.409996
+  },
+  {
+    "id": "w415",
+    "text": "to",
+    "start": 124.409996,
+    "end": 124.57
+  },
+  {
+    "id": "w416",
+    "text": "get",
+    "start": 124.57,
+    "end": 124.81
+  },
+  {
+    "id": "w417",
+    "text": "people",
+    "start": 124.81,
+    "end": 125.21
+  },
+  {
+    "id": "w418",
+    "text": "they",
+    "start": 125.21,
+    "end": 125.369995
+  },
+  {
+    "id": "w419",
+    "text": "are",
+    "start": 125.369995,
+    "end": 125.53
+  },
+  {
+    "id": "w420",
+    "text": "even",
+    "start": 125.53,
+    "end": 125.69
+  },
+  {
+    "id": "w421",
+    "text": "leading",
+    "start": 125.69,
+    "end": 125.93
+  },
+  {
+    "id": "w422",
+    "text": "their",
+    "start": 125.93,
+    "end": 126.17
+  },
+  {
+    "id": "w423",
+    "text": "opinion,",
+    "start": 126.17,
+    "end": 126.729996
+  },
+  {
+    "id": "w424",
+    "text": "trying",
+    "start": 126.729996,
+    "end": 126.89
+  },
+  {
+    "id": "w425",
+    "text": "to",
+    "start": 126.89,
+    "end": 127.049995
+  },
+  {
+    "id": "w426",
+    "text": "get",
+    "start": 127.049995,
+    "end": 127.13
+  },
+  {
+    "id": "w427",
+    "text": "people's",
+    "start": 127.13,
+    "end": 127.53
+  },
+  {
+    "id": "w428",
+    "text": "opinion",
+    "start": 127.53,
+    "end": 128.09
+  },
+  {
+    "id": "w429",
+    "text": "by",
+    "start": 128.17,
+    "end": 128.49
+  },
+  {
+    "id": "w430",
+    "text": "trying",
+    "start": 128.49,
+    "end": 128.89
+  },
+  {
+    "id": "w431",
+    "text": "to",
+    "start": 128.89,
+    "end": 129.29
+  },
+  {
+    "id": "w432",
+    "text": "mesh",
+    "start": 129.29,
+    "end": 129.61
+  },
+  {
+    "id": "w433",
+    "text": "people",
+    "start": 129.61,
+    "end": 129.93
+  },
+  {
+    "id": "w434",
+    "text": "together,",
+    "start": 129.93,
+    "end": 130.25
+  },
+  {
+    "id": "w435",
+    "text": "trying",
+    "start": 130.365,
+    "end": 130.68501
+  },
+  {
+    "id": "w436",
+    "text": "to",
+    "start": 130.68501,
+    "end": 130.845
+  },
+  {
+    "id": "w437",
+    "text": "bring",
+    "start": 130.845,
+    "end": 131.085
+  },
+  {
+    "id": "w438",
+    "text": "people",
+    "start": 131.085,
+    "end": 131.405
+  },
+  {
+    "id": "w439",
+    "text": "together.",
+    "start": 131.405,
+    "end": 131.88501
+  },
+  {
+    "id": "w440",
+    "text": "Now",
+    "start": 131.88501,
+    "end": 132.205
+  },
+  {
+    "id": "w441",
+    "text": "a",
+    "start": 132.205,
+    "end": 132.60501
+  },
+  {
+    "id": "w442",
+    "text": "man",
+    "start": 132.60501,
+    "end": 132.925
+  },
+  {
+    "id": "w443",
+    "text": "who",
+    "start": 132.925,
+    "end": 133.16501
+  },
+  {
+    "id": "w444",
+    "text": "must",
+    "start": 133.16501,
+    "end": 133.32501
+  },
+  {
+    "id": "w445",
+    "text": "lead",
+    "start": 133.32501,
+    "end": 133.565
+  },
+  {
+    "id": "w446",
+    "text": "our",
+    "start": 133.565,
+    "end": 133.80501
+  },
+  {
+    "id": "w447",
+    "text": "rights,",
+    "start": 133.80501,
+    "end": 134.125
+  },
+  {
+    "id": "w448",
+    "text": "who",
+    "start": 134.125,
+    "end": 134.285
+  },
+  {
+    "id": "w449",
+    "text": "must",
+    "start": 134.285,
+    "end": 134.52501
+  },
+  {
+    "id": "w450",
+    "text": "actually",
+    "start": 134.52501,
+    "end": 134.845
+  },
+  {
+    "id": "w451",
+    "text": "do",
+    "start": 134.845,
+    "end": 135.085
+  },
+  {
+    "id": "w452",
+    "text": "things",
+    "start": 135.085,
+    "end": 135.405
+  },
+  {
+    "id": "w453",
+    "text": "the",
+    "start": 135.405,
+    "end": 135.725
+  },
+  {
+    "id": "w454",
+    "text": "right",
+    "start": 135.725,
+    "end": 135.88501
+  },
+  {
+    "id": "w455",
+    "text": "way,",
+    "start": 135.88501,
+    "end": 136.445
+  },
+  {
+    "id": "w456",
+    "text": "must",
+    "start": 136.52501,
+    "end": 136.925
+  },
+  {
+    "id": "w457",
+    "text": "work",
+    "start": 136.925,
+    "end": 137.24501
+  },
+  {
+    "id": "w458",
+    "text": "with",
+    "start": 137.24501,
+    "end": 137.405
+  },
+  {
+    "id": "w459",
+    "text": "the",
+    "start": 137.405,
+    "end": 137.565
+  },
+  {
+    "id": "w460",
+    "text": "wife.",
+    "start": 137.565,
+    "end": 137.96501
+  },
+  {
+    "id": "w461",
+    "text": "Beautiful.",
+    "start": 137.96501,
+    "end": 138.285
+  }
+]

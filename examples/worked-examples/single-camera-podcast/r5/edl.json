@@ -1,0 +1,267 @@
+{
+ "source": "../source.mov",
+ "output": {
+  "width": 2160,
+  "height": 3840,
+  "fps": 30
+ },
+ "audioFadeSec": 0.02,
+ "segments": [
+  {
+   "beat": "speech",
+   "in": 1342.89,
+   "out": 1346.94
+  },
+  {
+   "beat": "speech",
+   "in": 1347.03,
+   "out": 1348.02
+  },
+  {
+   "beat": "speech",
+   "in": 1348.86,
+   "out": 1350.23
+  },
+  {
+   "beat": "speech",
+   "in": 1350.33,
+   "out": 1350.84
+  },
+  {
+   "beat": "speech",
+   "in": 1351.41,
+   "out": 1352.32
+  },
+  {
+   "beat": "speech",
+   "in": 1352.61,
+   "out": 1353.38
+  },
+  {
+   "beat": "speech",
+   "in": 1353.94,
+   "out": 1356.19
+  },
+  {
+   "beat": "speech",
+   "in": 1356.4,
+   "out": 1356.89
+  },
+  {
+   "beat": "speech",
+   "in": 1357.35,
+   "out": 1359.2
+  },
+  {
+   "beat": "speech",
+   "in": 1359.41,
+   "out": 1360.02
+  },
+  {
+   "beat": "speech",
+   "in": 1360.17,
+   "out": 1365.18
+  },
+  {
+   "beat": "speech",
+   "in": 1365.38,
+   "out": 1370.25
+  },
+  {
+   "beat": "speech",
+   "in": 1370.63,
+   "out": 1371.1
+  },
+  {
+   "beat": "speech",
+   "in": 1371.66,
+   "out": 1373.46
+  },
+  {
+   "beat": "speech",
+   "in": 1373.78,
+   "out": 1375.45
+  },
+  {
+   "beat": "speech",
+   "in": 1375.69,
+   "out": 1384.07
+  },
+  {
+   "beat": "speech",
+   "in": 1384.33,
+   "out": 1387.34
+  },
+  {
+   "beat": "speech",
+   "in": 1387.8,
+   "out": 1388.4
+  },
+  {
+   "beat": "speech",
+   "in": 1388.57,
+   "out": 1388.82
+  },
+  {
+   "beat": "speech",
+   "in": 1389.06,
+   "out": 1389.43
+  },
+  {
+   "beat": "speech",
+   "in": 1389.6,
+   "out": 1389.96
+  },
+  {
+   "beat": "speech",
+   "in": 1390.13,
+   "out": 1390.79
+  },
+  {
+   "beat": "speech",
+   "in": 1391.33,
+   "out": 1392.49
+  },
+  {
+   "beat": "speech",
+   "in": 1393.01,
+   "out": 1394.31
+  },
+  {
+   "beat": "speech",
+   "in": 1394.81,
+   "out": 1395.66
+  },
+  {
+   "beat": "speech",
+   "in": 1395.81,
+   "out": 1397.69
+  },
+  {
+   "beat": "speech",
+   "in": 1398.95,
+   "out": 1400.51
+  },
+  {
+   "beat": "speech",
+   "in": 1400.69,
+   "out": 1401.63
+  },
+  {
+   "beat": "speech",
+   "in": 1401.76,
+   "out": 1402.64
+  },
+  {
+   "beat": "speech",
+   "in": 1402.95,
+   "out": 1407.83
+  },
+  {
+   "beat": "speech",
+   "in": 1407.98,
+   "out": 1409.6
+  },
+  {
+   "beat": "speech",
+   "in": 1409.74,
+   "out": 1410.82
+  },
+  {
+   "beat": "speech",
+   "in": 1411.18,
+   "out": 1412.25
+  },
+  {
+   "beat": "speech",
+   "in": 1412.42,
+   "out": 1415.84
+  },
+  {
+   "beat": "speech",
+   "in": 1415.95,
+   "out": 1417.6
+  },
+  {
+   "beat": "speech",
+   "in": 1417.73,
+   "out": 1418.99
+  },
+  {
+   "beat": "speech",
+   "in": 1419.12,
+   "out": 1421.14
+  },
+  {
+   "beat": "speech",
+   "in": 1421.58,
+   "out": 1425.07
+  },
+  {
+   "beat": "speech",
+   "in": 1425.28,
+   "out": 1426.72
+  },
+  {
+   "beat": "speech",
+   "in": 1427.16,
+   "out": 1427.78
+  },
+  {
+   "beat": "speech",
+   "in": 1427.96,
+   "out": 1428.75
+  },
+  {
+   "beat": "speech",
+   "in": 1429.21,
+   "out": 1431.34
+  },
+  {
+   "beat": "speech",
+   "in": 1431.66,
+   "out": 1432.62
+  },
+  {
+   "beat": "speech",
+   "in": 1432.94,
+   "out": 1434.42
+  },
+  {
+   "beat": "speech",
+   "in": 1434.66,
+   "out": 1436.43
+  },
+  {
+   "beat": "speech",
+   "in": 1436.54,
+   "out": 1437.51
+  },
+  {
+   "beat": "speech",
+   "in": 1437.7,
+   "out": 1438.7
+  },
+  {
+   "beat": "speech",
+   "in": 1438.84,
+   "out": 1441.54
+  },
+  {
+   "beat": "speech",
+   "in": 1441.7,
+   "out": 1443.63
+  },
+  {
+   "beat": "speech",
+   "in": 1443.75,
+   "out": 1444.44
+  },
+  {
+   "beat": "speech",
+   "in": 1444.59,
+   "out": 1447.84
+  }
+ ],
+ "holdSec": 2.6
+}

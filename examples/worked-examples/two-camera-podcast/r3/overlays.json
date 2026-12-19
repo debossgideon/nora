@@ -1,0 +1,149 @@
+{
+ "transcript": "check/transcript.json",
+ "corrections": {
+  "make@74.86": "made"
+ },
+ "keywords": [
+  "woman",
+  "marriage",
+  "leadership",
+  "capacity",
+  "judgment",
+  "election",
+  "background",
+  "courtship",
+  "dating"
+ ],
+ "hookTitle": {
+  "start": 0.05,
+  "end": 4.3,
+  "plain": "What “I do”",
+  "accent": "really means",
+  "caps": "BEFORE YOU SAY IT",
+  "pill": "YOU CHOSE HIM"
+ },
+ "sections": [
+  {
+   "at": 25.75,
+   "dur": 3.25,
+   "label": "She already judged",
+   "title": "His leadership"
+  },
+  {
+   "at": 49.9,
+   "dur": 4.2,
+   "label": "It's like electing",
+   "title": "A president"
+  },
+  {
+   "at": 102.36,
+   "dur": 4.04,
+   "label": "Find out while you're",
+   "title": "Still dating"
+  }
+ ],
+ "emphasis": [
+  {
+   "from": 20.77,
+   "to": 22.15,
+   "lead": "I am willing to",
+   "big": "submit"
+  },
+  {
+   "from": 32.96,
+   "to": 34.1,
+   "lead": "It's no longer",
+   "big": "a mystery"
+  },
+  {
+   "from": 72.86,
+   "to": 74.05,
+   "lead": "But you chose",
+   "big": "the president"
+  },
+  {
+   "from": 108.12,
+   "to": 110.6,
+   "lead": "Does this person have",
+   "big": "the capacity?"
+  }
+ ],
+ "commentCard": {
+  "at": 80.38,
+  "dur": 5.82,
+  "text": "I DO",
+  "who": "@degxifi"
+ },
+ "fx": [
+  {
+   "type": "badge",
+   "id": "b11",
+   "at": 4.8,
+   "until": 7.9,
+   "text": "He chooses",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b12",
+   "at": 8.16,
+   "until": 10.85,
+   "text": "She accepts or declines",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b13",
+   "at": 75.2,
+   "until": 77.5,
+   "text": "Check before you choose",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "badge",
+   "id": "b14",
+   "at": 99.48,
+   "until": 101.1,
+   "text": "Before you say “I do”",
+   "y": 900,
+   "x": 0
+  },
+  {
+   "type": "card",
+   "id": "ido",
+   "at": 86.6,
+   "until": 94.95,
+   "title": "“I do” means I'm willing to…",
+   "lines": [
+    {
+     "at": 87.56,
+     "text": "Be under you",
+     "check": true
+    },
+    {
+     "at": 89.4,
+     "text": "Obey",
+     "check": true
+    },
+    {
+     "at": 91.2,
+     "text": "Work with you",
+     "check": true
+    },
+    {
+     "at": 93.1,
+     "text": "Have you lead me",
+     "check": true
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": 116.3,
+  "handle": "@degxifi",
+  "tagline": "Choose who leads you"
+ }
+}

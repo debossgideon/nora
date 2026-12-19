@@ -1,0 +1,197 @@
+[
+ {
+  "t": 0.07,
+  "kind": "sweep",
+  "gain": -3
+ },
+ {
+  "t": 0.25,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 0.47,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 5.28,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 5.63,
+  "kind": "shimmer",
+  "gain": -3
+ },
+ {
+  "t": 10.16,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 18.24,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 20.48,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 41.12,
+  "kind": "whoosh",
+  "gain": -2
+ },
+ {
+  "t": 46.91,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 47.26,
+  "kind": "shimmer",
+  "gain": -3
+ },
+ {
+  "t": 50.52,
+  "kind": "whoosh",
+  "gain": -2
+ },
+ {
+  "t": 60.27,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 73.77,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 77.38,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 77.72999999999999,
+  "kind": "shimmer",
+  "gain": -3
+ },
+ {
+  "t": 82.1,
+  "kind": "tick",
+  "gain": 0
+ },
+ {
+  "t": 82.35,
+  "kind": "tick",
+  "gain": -4
+ },
+ {
+  "t": 83.38,
+  "kind": "tick",
+  "gain": 0
+ },
+ {
+  "t": 83.67999999999999,
+  "kind": "pop",
+  "gain": -3
+ },
+ {
+  "t": 84.49,
+  "kind": "tick",
+  "gain": 0
+ },
+ {
+  "t": 84.78999999999999,
+  "kind": "pop",
+  "gain": -3
+ },
+ {
+  "t": 85.77,
+  "kind": "tick",
+  "gain": 0
+ },
+ {
+  "t": 86.07,
+  "kind": "pop",
+  "gain": -3
+ },
+ {
+  "t": 87.95,
+  "kind": "popup",
+  "gain": -3
+ },
+ {
+  "t": 88.45,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 88.57000000000001,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 88.69,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 89.11,
+  "kind": "pop",
+  "gain": 0
+ },
+ {
+  "t": 90.65,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 91,
+  "kind": "shimmer",
+  "gain": -3
+ },
+ {
+  "t": 97.21,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 108.83,
+  "kind": "whoosh",
+  "gain": -2
+ },
+ {
+  "t": 128.25,
+  "kind": "whoosh",
+  "gain": -2
+ },
+ {
+  "t": 135.04,
+  "kind": "popup",
+  "gain": -2
+ },
+ {
+  "t": 138.72,
+  "kind": "tick",
+  "gain": -6
+ },
+ {
+  "t": 139.07,
+  "kind": "shimmer",
+  "gain": -3
+ },
+ {
+  "t": 140.1,
+  "kind": "sweep",
+  "gain": -5
+ },
+ {
+  "t": 140.35,
+  "kind": "chime",
+  "gain": -4
+ }
+]

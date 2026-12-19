@@ -1,0 +1,501 @@
+{
+  "transcript": "check/transcript.json",
+  "corrections": {
+    "way.@1.44": "way,",
+    "Everybody's@1.92": "everybody's",
+    "routing@2.48": "rooting",
+    "seeing@18.48": "saying",
+    "feel@126.56": "faint.",
+    "it.@126.88": "",
+    "can't@128.00": "can",
+    "eh?@148.32": ""
+  },
+  "keywords": [
+    "against",
+    "rooting",
+    "succeed.",
+    "Lagos.",
+    "videographer.",
+    "videographers",
+    "applicants,",
+    "exercise",
+    "lady,",
+    "energy,",
+    "chill.",
+    "attention.",
+    "fail.",
+    "restaurant",
+    "poisoning.",
+    "interviewed",
+    "happy,",
+    "dear.",
+    "secretly",
+    "nobody's",
+    "expectations",
+    "public",
+    "weird",
+    "attitude",
+    "community",
+    "difficult",
+    "change.",
+    "intention",
+    "free,",
+    "sue",
+    "okay,",
+    "front"
+  ],
+  "emphasis": [
+    {
+      "from": 84.81,
+      "to": 86.1,
+      "lead": "I want you to",
+      "big": "Succeed"
+    },
+    {
+      "from": 109.29,
+      "to": 110.95,
+      "lead": "They're not waiting for you to",
+      "big": "Fail"
+    },
+    {
+      "from": 155.12,
+      "to": 157.15,
+      "lead": "Everybody is secretly",
+      "big": "Rooting for You"
+    }
+  ],
+  "sections": [
+    {
+      "at": 24.0,
+      "dur": 3.0,
+      "label": "The Story:",
+      "title": "3 Weeks of Hiring"
+    },
+    {
+      "at": 58.57,
+      "dur": 3.0,
+      "label": "The Moment:",
+      "title": "She Felt Judged"
+    },
+    {
+      "at": 144.56,
+      "dur": 2.6,
+      "label": "Remember:",
+      "title": "They're for You"
+    }
+  ],
+  "commentCard": {
+    "at": 155.0,
+    "dur": 4.75,
+    "text": "ROOTING"
+  },
+  "intro": {
+    "start": 0,
+    "end": 4.3,
+    "matte": "subject.webm",
+    "top": [
+      "In a very weird way,",
+      "everybody's"
+    ],
+    "hero": "ROOTING",
+    "accent": "for you",
+    "handoff": "to <span class=\"kw\">succeed.</span>",
+    "handoffAt": 3.2,
+    "heroSpokenAt": 2.48
+  },
+  "layouts": [
+    {
+      "at": 88.81,
+      "until": 95.6,
+      "mode": "card",
+      "kicker": "LESSON ONE",
+      "header": {
+        "num": "01",
+        "line1": "The",
+        "line2": "audience"
+      },
+      "items": [
+        {
+          "at": 91.61,
+          "icon": "🎤",
+          "title": "You step up to speak",
+          "sub": "the room goes quiet"
+        },
+        {
+          "at": 93.77,
+          "icon": "🤫",
+          "title": "People keep quiet",
+          "sub": "they came for a reason"
+        }
+      ]
+    },
+    {
+      "at": 99.77,
+      "until": 105.7,
+      "mode": "stack",
+      "kicker": "WHAT THE ROOM GAVE YOU",
+      "items": [
+        {
+          "type": "flow",
+          "nodes": [
+            {
+              "at": 99.95,
+              "icon": "🚶",
+              "label": "they came"
+            },
+            {
+              "at": 100.81,
+              "icon": "👀",
+              "label": "their attention"
+            },
+            {
+              "at": 103.93,
+              "icon": "💳",
+              "label": "not free"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "at": 111.04,
+      "until": 118.7,
+      "mode": "card",
+      "kicker": "LESSON TWO",
+      "header": {
+        "num": "02",
+        "line1": "The",
+        "line2": "restaurant"
+      },
+      "items": [
+        {
+          "at": 114.48,
+          "icon": "🍽️",
+          "title": "You go out to eat",
+          "sub": "and the staff seem cold"
+        }
+      ]
+    },
+    {
+      "at": 124.32,
+      "until": 132.6,
+      "mode": "stack",
+      "kicker": "WHAT A BAD MEAL COSTS THEM",
+      "items": [
+        {
+          "type": "flow",
+          "nodes": [
+            {
+              "at": 128.48,
+              "icon": "🤢",
+              "label": "food poisoning"
+            },
+            {
+              "at": 129.84,
+              "icon": "🔒",
+              "label": "shut down"
+            },
+            {
+              "at": 132.08,
+              "icon": "⚖️",
+              "label": "sued"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "at": 136.0,
+      "until": 144.0,
+      "mode": "card",
+      "kicker": "WHAT THEY WANT FOR YOU",
+      "header": {
+        "num": "02",
+        "line1": "The",
+        "line2": "restaurant"
+      },
+      "items": [
+        {
+          "type": "flow",
+          "nodes": [
+            {
+              "at": 138.08,
+              "icon": "🍽️",
+              "label": "eat"
+            },
+            {
+              "at": 138.96,
+              "icon": "😊",
+              "label": "be happy"
+            },
+            {
+              "at": 139.52,
+              "icon": "🏠",
+              "label": "go home"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fx": [
+    {
+      "type": "card",
+      "id": "fx-interview",
+      "at": 5.12,
+      "until": 22.4,
+      "title": "Interview",
+      "lines": [
+        {
+          "at": 10.88,
+          "text": "Looking for: the one",
+          "color": "#ff9a3c"
+        },
+        {
+          "at": 14.88,
+          "text": "Role: Videographer 🎥",
+          "color": "#7a8cff"
+        }
+      ]
+    },
+    {
+      "type": "face",
+      "id": "fx-guy",
+      "at": 10.88,
+      "until": 15.8,
+      "emoji": "🙂",
+      "side": "right",
+      "label": "the guy?",
+      "tints": [
+        {
+          "at": 10.88,
+          "tone": "orange"
+        }
+      ]
+    },
+    {
+      "type": "halo",
+      "id": "fx-world",
+      "at": 21.2,
+      "until": 23.8,
+      "dots": 28
+    },
+    {
+      "type": "grid",
+      "id": "fx-applicants",
+      "at": 27.8,
+      "until": 41.6,
+      "cols": 12,
+      "cell": 22,
+      "stages": [
+        {
+          "at": 27.92,
+          "count": 12
+        },
+        {
+          "at": 33.6,
+          "count": 120
+        }
+      ],
+      "labels": [
+        {
+          "at": 27.92,
+          "text": "a dozen"
+        },
+        {
+          "at": 33.6,
+          "text": "applicants"
+        },
+        {
+          "at": 38.72,
+          "text": "only a few"
+        }
+      ],
+      "recolor": {
+        "at": 36.4,
+        "keep": 8
+      }
+    },
+    {
+      "type": "badge",
+      "id": "fx-lagos",
+      "at": 30.88,
+      "until": 33.4,
+      "text": "📍 Lagos",
+      "x": 790,
+      "y": 1350
+    },
+    {
+      "type": "face",
+      "id": "fx-attitude",
+      "at": 46.0,
+      "until": 48.3,
+      "emoji": "😤",
+      "side": "left",
+      "label": "attitude",
+      "tints": [
+        {
+          "at": 46.0,
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "id": "fx-days",
+      "at": 50.6,
+      "until": 54.6,
+      "cols": 7,
+      "cell": 34,
+      "stages": [
+        {
+          "at": 50.72,
+          "count": 21
+        }
+      ],
+      "labels": [
+        {
+          "at": 50.9,
+          "text": "21 days"
+        }
+      ]
+    },
+    {
+      "type": "halo",
+      "id": "fx-community",
+      "at": 55.5,
+      "until": 58.4,
+      "dots": 32
+    },
+    {
+      "type": "face",
+      "id": "fx-her",
+      "at": 60.45,
+      "until": 74.0,
+      "emoji": "👩🏾",
+      "side": "right",
+      "label": "her",
+      "tints": [
+        {
+          "at": 60.45,
+          "tone": "orange"
+        },
+        {
+          "at": 68.49,
+          "tone": "red"
+        },
+        {
+          "at": 73.61,
+          "tone": "calm"
+        }
+      ]
+    },
+    {
+      "type": "arc",
+      "id": "fx-arc-her",
+      "at": 68.6,
+      "until": 72.6,
+      "from": [
+        880,
+        1110
+      ],
+      "to": [
+        560,
+        820
+      ]
+    },
+    {
+      "type": "badge",
+      "id": "fx-chill",
+      "at": 73.61,
+      "until": 75.6,
+      "text": "✓ chill",
+      "x": 760,
+      "y": 1300
+    },
+    {
+      "type": "card",
+      "id": "fx-told",
+      "at": 74.17,
+      "until": 84.6,
+      "title": "What I told her",
+      "lines": [
+        {
+          "at": 74.33,
+          "text": "I want you to get this job",
+          "color": "#39d98a",
+          "check": true
+        },
+        {
+          "at": 77.77,
+          "text": "Not making it difficult",
+          "color": "#39d98a",
+          "check": true
+        },
+        {
+          "at": 82.65,
+          "text": "I want to stop looking",
+          "color": "#39d98a",
+          "check": true
+        }
+      ]
+    },
+    {
+      "type": "feed",
+      "id": "fx-feed",
+      "at": 86.17,
+      "until": 88.75,
+      "items": [
+        "literally me 🙋",
+        "this is me at work 😩",
+        "felt this"
+      ],
+      "tag": "illustration"
+    },
+    {
+      "type": "halo",
+      "id": "fx-forget",
+      "at": 147.4,
+      "until": 153.0,
+      "dots": 30,
+      "disperseAt": 150.6
+    },
+    {
+      "type": "recap",
+      "id": "fx-recap",
+      "at": 153.5,
+      "until": 155.1,
+      "shrinkAt": 154.6,
+      "items": [
+        {
+          "at": 153.6,
+          "text": "Hiring story",
+          "color": "#ff3b3b"
+        },
+        {
+          "at": 153.85,
+          "text": "The audience",
+          "color": "#ffd84a"
+        },
+        {
+          "at": 154.1,
+          "text": "The restaurant",
+          "color": "#b388ff"
+        },
+        {
+          "at": 154.35,
+          "text": "They're rooting for you",
+          "color": "#39d98a"
+        }
+      ]
+    },
+    {
+      "type": "halo",
+      "id": "fx-end",
+      "at": 157.2,
+      "until": 159.75,
+      "dots": 34,
+      "disperseAt": 158.6
+    }
+  ]
+}
