@@ -17,7 +17,7 @@ One company with four ways to help people grow (from the Degxifi ad copy):
 - **Market:** Nigeria first (Lagos, Abuja), then Africa. Audience reads English; Pidgin lines appear in video.
 - **Handles:** @degxifi (client reels, podcast), @degxifimedia (the media arm). *(confirm which handle each channel uses)*
 - **Posting accounts (Metricool brand "Degxifi Media", blogId 9044142):** Instagram, Facebook page, TikTok, YouTube, X.
-- **Website:** *(confirm the URL; a web search for "Degxifi" found nothing, so the site is not yet indexed)*
+- **Website:** https://degxifi.xyz/ · **App:** https://app.degxifi.com/
 
 ## Content pillars
 
@@ -29,7 +29,10 @@ One company with four ways to help people grow (from the Degxifi ad copy):
 ## Niche to watch daily (seed list; the trends job grows it)
 
 - **Topics:** liquidity provision, liquidity pools, impermanent loss, yield/APY, DEX vs CEX, stablecoin savings, naira devaluation, P2P trading in Nigeria, SEC Nigeria crypto rules, crypto taxes in Nigeria, cashing out crypto, rug pulls and scams.
-- **Competitors / reference accounts** *(the trends job fills in names it verifies; never invent accounts)*:
+- **Competitors / reference accounts** (named by the owner 2026-12-19; the trends job verifies handles and adds more, never invents accounts):
+  - **Binance** (exchange, P2P, Binance Square/Academy content)
+  - **Base** (Coinbase's L2: onchain apps, LP pools, builder content)
+  - **"JRoid"** as the owner wrote it *(confirm the exact name; possibly an exchange or app such as Roqqu)*
   - Nigerian crypto exchanges and P2P apps
   - Nigerian fintech/neobank apps
   - DeFi protocols with LP products (Uniswap, PancakeSwap, Curve and similar)
