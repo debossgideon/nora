@@ -15,6 +15,12 @@
     "order": "DEGXIFI-AD-estate-ad",
     "firstSlot": "ASAP",
     "approved": true,
-    "note": "Approved 2026-12-19: post now (not a 06:00/18:00 slot) to Instagram Reel, Facebook Reel, TikTok, YouTube as a regular video (3:34 is over the Shorts limit). X skipped (over 140 s). Waiting on GitHub sign-in for hosting."
+    "note": "IG+FB reel (long) id 475662447; TikTok+YouTube video (short) id 475662533; X skipped (>140 s). Hosted on debossgideon/degxifi-reels.",
+    "scheduled": true,
+    "scheduledAt": "2026-12-19T10:45:00 Africa/Lagos",
+    "metricoolPostIds": [
+      475662447,
+      475662533
+    ]
   }
 ]
